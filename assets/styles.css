@@ -82,4 +82,4 @@ p.muted a{padding-block:14px}
 @media(prefers-reduced-motion:no-preference){@view-transition{navigation:auto}::view-transition-group(root){animation-duration:.2s}.site-header{view-transition-name:kopf}.sticky-cta{view-transition-name:cta}}
 
 /* WA-049 (Web-Totalprüfung 01.12.): Hinweis-, Etikett- und Kartentexte nicht unter 14 px */
-small,.eyebrow,.k-ue,.k-badge,.k-chip,.foot-h,.termin-dauer,.ki-hinweis,.ki-seitenhinweis{font-size:max(.875rem,1em)}
+small,.eyebrow,.k-ue,.k-badge,.k-chip,.foot-h,.termin-dauer,.ki-hinweis,.ki-seitenhinweis{font-size:.875rem}
