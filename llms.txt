@@ -27,22 +27,22 @@ Jeder Satz ist eigenständig zitierbar und mit der Fundstelle belegt.
 - Erste-Hilfe-Ausbildung und -Fortbildung sind für betriebliche Ersthelfer in der Regel über Berufsgenossenschaft oder Unfallkasse abrechenbar.
 
 ## Kursformate
-- [Erste-Hilfe-Ausbildung (EHA)](https://www.erstehilfe-worbis.de/kurse/erste-hilfe-ausbildung/): Ein Tag in Worbis — und der Führerschein-Nachweis liegt vor. 9 Unterrichtseinheiten · 1 Tag, ab 30 €.
-- [Erste-Hilfe-Fortbildung (EHF)](https://www.erstehilfe-worbis.de/kurse/erste-hilfe-fortbildung/): Alle zwei Jahre fällig — ein Tag, und die Frist läuft neu. 9 Unterrichtseinheiten · 1 Tag, ab 50 €.
-- [Erste Hilfe für Bildungs- & Betreuungseinrichtungen (EHB)](https://www.erstehilfe-worbis.de/kurse/erste-hilfe-bildungseinrichtungen/): Für Erzieher:innen und Lehrkräfte aus dem Eichsfeld. 9 Unterrichtseinheiten · 1 Tag, ab 50 €.
-- [Erste Hilfe für Babys & Kleinkinder (EHBK)](https://www.erstehilfe-worbis.de/kurse/erste-hilfe-baby-kind/): Ein Abend in Worbis — für Eltern, Großeltern und Paten. kompakter Abendkurs, ab 50 €.
-- [Brandschutzhelfer (BH)](https://www.erstehilfe-worbis.de/kurse/brandschutzhelfer/): Mit echter Löschübung — Pflicht im Betrieb. ca. 4 Stunden · Theorie & Praxis, ab 50 €.
-- [Notfalltraining (NFT)](https://www.erstehilfe-worbis.de/kurse/notfalltraining/): Für Praxen und Pflegeteams — bei euch oder in Worbis. 4 Stunden · praxisorientiert, ab 50 €.
-- [Ausbilder-Qualifikation — Themenbereich 1 (LK1)](https://www.erstehilfe-worbis.de/kurse/lehrkraefte-ausbildung-tb1/): Der erste von zwei Blöcken auf dem Weg zum Ausbilder. 3 Tage, ab 150 €.
-- [Ausbilder-Qualifikation — Themenbereich 2 (LK2)](https://www.erstehilfe-worbis.de/kurse/lehrkraefte-ausbildung-tb2/): Der zweite Block — am Ende leitet ihr einen Kurstag allein. 4 Tage, ab 200 €.
-- [Ausbilder-Fortbildung (LKF)](https://www.erstehilfe-worbis.de/kurse/lehrkraefte-fortbildung/): Alle drei Jahre fällig — zwei Tage, und die Frist läuft neu. 16 Unterrichtseinheiten · 2 Tage, ab 100 €.
+- [Erste-Hilfe-Ausbildung (EHA)](https://www.erstehilfe-worbis.de/kurse/erste-hilfe-ausbildung/): Ein Tag in Worbis — und der Führerschein-Nachweis liegt vor. 9 Unterrichtseinheiten · 1 Tag, 30 €.
+- [Erste-Hilfe-Fortbildung (EHF)](https://www.erstehilfe-worbis.de/kurse/erste-hilfe-fortbildung/): Alle zwei Jahre fällig — ein Tag, und die Frist läuft neu. 9 Unterrichtseinheiten · 1 Tag, 50 €.
+- [Erste Hilfe für Bildungs- & Betreuungseinrichtungen (EHB)](https://www.erstehilfe-worbis.de/kurse/erste-hilfe-bildungseinrichtungen/): Für Erzieher:innen und Lehrkräfte aus dem Eichsfeld. 9 Unterrichtseinheiten · 1 Tag, 50 €.
+- [Erste Hilfe für Babys & Kleinkinder (EHBK)](https://www.erstehilfe-worbis.de/kurse/erste-hilfe-baby-kind/): Ein Abend in Worbis — für Eltern, Großeltern und Paten. kompakter Abendkurs, 50 €.
+- [Brandschutzhelfer (BH)](https://www.erstehilfe-worbis.de/kurse/brandschutzhelfer/): Mit echter Löschübung — Pflicht im Betrieb. ca. 4 Stunden · Theorie & Praxis, 50 €.
+- [Notfalltraining (NFT)](https://www.erstehilfe-worbis.de/kurse/notfalltraining/): Für Praxen und Pflegeteams — bei euch oder in Worbis. 4 Stunden · praxisorientiert, 50 €.
+- [Ausbilder-Qualifikation — Themenbereich 1 (LK1)](https://www.erstehilfe-worbis.de/kurse/lehrkraefte-ausbildung-tb1/): Der erste von zwei Blöcken auf dem Weg zum Ausbilder. 3 Tage, 150 €.
+- [Ausbilder-Qualifikation — Themenbereich 2 (LK2)](https://www.erstehilfe-worbis.de/kurse/lehrkraefte-ausbildung-tb2/): Der zweite Block — am Ende leitet ihr einen Kurstag allein. 4 Tage, 200 €.
+- [Ausbilder-Fortbildung (LKF)](https://www.erstehilfe-worbis.de/kurse/lehrkraefte-fortbildung/): Alle drei Jahre fällig — zwei Tage, und die Frist läuft neu. 16 Unterrichtseinheiten · 2 Tage, 100 €.
 - [Lehrbeauftragter Erste Hilfe (LBEH)](https://www.erstehilfe-worbis.de/kurse/lehrbeauftragter-erste-hilfe/): Qualifizierungskurs für künftige Lehrbeauftragte (Anerkennungsstatus: Auskunft vor Buchung auf Anfrage) — 14 Tage. mindestens 120 Unterrichtseinheiten · 14 Tage, 700 €.
 - [Lehrbeauftragten-Fortbildung (LBEHF)](https://www.erstehilfe-worbis.de/kurse/lehrbeauftragten-fortbildung/): 24 Unterrichtseinheiten an drei Tagen. 24 Unterrichtseinheiten · 3 Tage, 150 €.
 - [Ausbildung Lehrkraft betrieblicher Sanitätsdienst (LKBSQ)](https://www.erstehilfe-worbis.de/kurse/lehrkraft-betriebssanitaetsdienst-ausbildung/): Fachdidaktische Lehrkräfteschulung — zwei Tage. 16 Unterrichtseinheiten · 2 Tage, 100 €.
 - [Arbeitsschutzschulung Lehrkraft Betriebssanitätsdienst (LKBSAS)](https://www.erstehilfe-worbis.de/kurse/lehrkraft-betriebssanitaetsdienst-arbeitsschutz/): Sicherheit und Gesundheit im Betrieb — ein Tag. 8 Unterrichtseinheiten · 1 Tag, 50 €.
-- [Betriebssanitäter — Grundausbildung (BSG)](https://www.erstehilfe-worbis.de/kurse/betriebssanitaeter-grundausbildung/): Am Stück statt über Monate verteilt — mit Prüfung. 63 UE zzgl. Prüfung (i. d. R. 8 UE), ab 450 €.
-- [Betriebssanitäter — Aufbaulehrgang (BSA)](https://www.erstehilfe-worbis.de/kurse/betriebssanitaeter-aufbaulehrgang/): Der Anschluss an die Grundausbildung — danach ist es komplett. 32 UE zzgl. Prüfung (i. d. R. 8 UE), ab 250 €.
-- [Medizinischer Sanitätshelfer (SanH)](https://www.erstehilfe-worbis.de/kurse/sanitaetshelfer/): Sechs Tage — danach steht ihr im Sanitätsdienst nicht mehr daneben. 6 Tage, ab 300 €.
+- [Betriebssanitäter — Grundausbildung (BSG)](https://www.erstehilfe-worbis.de/kurse/betriebssanitaeter-grundausbildung/): Am Stück statt über Monate verteilt — mit Prüfung. 63 UE zzgl. Prüfung (i. d. R. 8 UE), 450 €.
+- [Betriebssanitäter — Aufbaulehrgang (BSA)](https://www.erstehilfe-worbis.de/kurse/betriebssanitaeter-aufbaulehrgang/): Der Anschluss an die Grundausbildung — danach ist es komplett. 32 UE zzgl. Prüfung (i. d. R. 8 UE), 250 €.
+- [Medizinischer Sanitätshelfer (SanH)](https://www.erstehilfe-worbis.de/kurse/sanitaetshelfer/): Sechs Tage — danach steht ihr im Sanitätsdienst nicht mehr daneben. 6 Tage, 300 €.
 
 ## Region
 - [Leinefelde-Worbis](https://www.erstehilfe-worbis.de/standorte/leinefelde-worbis/) — 37339, Landkreis Eichsfeld
