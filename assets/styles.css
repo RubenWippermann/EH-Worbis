@@ -89,3 +89,11 @@ button,input,select,textarea{font-family:inherit}
 /* Kopfzeile ab 1201 px: volle Navigation passt in die Breite (kein horizontaler Ueberlauf) */
 @media(min-width:1201px){.nav{max-width:1360px}}
 @media(min-width:1201px) and (max-width:1299px){.nav{gap:12px}.nav-links a{padding:12px 6px;font-size:.96rem}.nav-cta{margin-left:4px;padding:11px 12px!important}}
+/* Z20 (05.12.): KI-Kennzeichnung dezent (klein, gedaempft, kein Rahmen); Wortlaut unveraendert (Art. 50 KI-VO). Kontrast >= 4,5:1 hell und dunkel */
+.ki-hinweis,.ki-seitenhinweis{font-size:.75rem;line-height:1.35;font-weight:400;color:var(--muted)}
+.ki-hinweis{margin-top:4px;text-align:right}
+.ki-seitenhinweis{margin:1rem 0}
+.ki-hinweis.ki-hinweis--dunkel{display:block;margin:0;padding:6px 10px;color:var(--band-mute)}
+.illu-card{background:none;border:0;border-radius:0;padding:0}
+.illu-card .illu{border-radius:var(--r-lg)}
+.illu-card .illu+.ki-hinweis,.illu-card>.ki-hinweis{margin-top:4px}
