@@ -78,5 +78,5 @@ Jeder Satz ist eigenständig zitierbar und mit der Fundstelle belegt.
 - [Impressum](https://www.erstehilfe-worbis.de/impressum/) · [Datenschutz](https://www.erstehilfe-worbis.de/datenschutz/) · [AGB](https://www.erstehilfe-worbis.de/agb/) · [Widerruf](https://www.erstehilfe-worbis.de/widerruf/)
 
 ## Technik
-- Statische Website; Kurstermine und Formulare laufen live gegen die Kursverwaltung unter https://software-wippermann.de (öffentliche, CORS-freigegebene JSON-API).
+- Kurstermine sind online direkt buchbar.
 - Kein Tracking, keine Marketing-Cookies, keine externen Ressourcen.
