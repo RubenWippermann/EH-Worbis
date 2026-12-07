@@ -53,6 +53,8 @@ Jeder Satz ist eigenständig zitierbar und mit der Fundstelle belegt.
 - [Kurs vor Ort anfragen](https://www.erstehilfe-worbis.de/inhouse-kurse/)
 - [BG/UK-Abrechnung](https://www.erstehilfe-worbis.de/bg-uk-abrechnung/)
 - [Ratgeber](https://www.erstehilfe-worbis.de/ratgeber/)
+  - [Stabile Seitenlage: Wann sie richtig ist](https://www.erstehilfe-worbis.de/ratgeber/stabile-seitenlage-wann-richtig/)
+  - [Verbrennung und Verbrühung: Kühlen mit Maß](https://www.erstehilfe-worbis.de/ratgeber/verbrennung-verbruehung-erste-hilfe/)
   - [Führerschein-Kurs in Worbis: So läuft der Tag, das bringt ihr mit](https://www.erstehilfe-worbis.de/ratgeber/erste-hilfe-fuehrerschein-kurstag-ablauf/)
   - [Erste-Hilfe-Kurs für den Führerschein in Worbis und Leinefelde](https://www.erstehilfe-worbis.de/ratgeber/erste-hilfe-fuehrerschein-worbis/)
   - [Betriebliche Ersthelfer: Was DGUV Vorschrift 1 verlangt](https://www.erstehilfe-worbis.de/ratgeber/ersthelfer-betrieb-dguv-vorschrift-1/)
