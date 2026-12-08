@@ -66,7 +66,7 @@ F: Was verlangt § 19 FeV für den Führerschein?
 A: Maßgeblich ist § 19 der Fahrerlaubnis-Verordnung (FeV) — er verlangt eine Schulung in Erster Hilfe von mindestens neun Unterrichtseinheiten zu je 45 Minuten. Genau diesen Umfang hat unsere Erste-Hilfe-Ausbildung. Im Zweifel fragt ihr vorab bei eurer Führerscheinstelle nach.
 
 F: Wie lange ist die Bescheinigung gültig?
-A: Bescheinigungen über die Teilnahme an einer Ausbildung in Erster Hilfe gelten nach § 76 Nr. 11a FeV unbefristet als Nachweis beim Antrag auf Erteilung einer Fahrerlaubnis. Als betriebliche:r Ersthelfer:in musst du in der Regel alle zwei Jahre eine Erste-Hilfe-Fortbildung besuchen. Liegt die letzte Ausbildung oder Fortbildung länger zurück, kann man zunächst weiter als Ersthelfer:in eingesetzt werden; die Fortbildung muss zum nächstmöglichen Zeitpunkt erfolgen ( DGUV Fachbereich Erste Hilfe, FAQ 1.4 ).
+A: Bescheinigungen über die Teilnahme an einer Ausbildung in Erster Hilfe gelten nach § 76 Nr. 11a FeV unbefristet als Nachweis beim Antrag auf Erteilung einer Fahrerlaubnis. Als betriebliche:r Ersthelfer:in musst du in der Regel alle zwei Jahre eine Erste-Hilfe-Fortbildung besuchen. Nach Überschreiten der Zweijahresfrist wird nach der DGUV Regel 100-001 (Ziff. 4.8.3) in der Regel eine erneute Teilnahme an einer Erste-Hilfe-Ausbildung notwendig. Ob in deinem Fall eine Fortbildung genügt, klärst du vorab mit deinem Unfallversicherungsträger oder der zuständigen Stelle; wir beraten dich gern bei der Kurswahl.
 
 F: Kann mein Arbeitgeber den Kurs über die BG abrechnen?
 A: Ob und in welcher Höhe dein Unfallversicherungsträger (Berufsgenossenschaft, Unfallkasse) die Kosten übernimmt, entscheidet der Träger. Wir sagen keine Kostenübernahme zu; bitte klär das vor der Buchung mit deinem Träger. Kontakt für Fragen: Telefon 05527 7487518, E-Mail info@erstehilfe-worbis.de.
@@ -78,13 +78,13 @@ F: Brauche ich den Kurs erneut für die Wiedererteilung nach einer MPU?
 A: Ob für eine Wiedererteilung ein neuer Nachweis nötig ist, klärt die Führerscheinstelle. Ein kurzer Anruf dort vor der Buchung erspart im Zweifel unnötigen Aufwand. Der Kurs ersetzt die MPU nicht; über die MPU entscheidet allein die von euch gewählte Begutachtungsstelle. Eine Auswirkung auf das Ergebnis können wir nicht zusagen.
 
 F: Was, wenn die zwei Jahre schon abgelaufen sind?
-A: Die Vorschrift lässt in Ausnahmefällen einen gewissen Handlungsspielraum: Liegt die Ausbildung oder letzte Fortbildung länger als zwei Jahre zurück, kann die Person zunächst weiter als Ersthelfer:in eingesetzt werden, die Fortbildung muss aber zum nächstmöglichen Zeitpunkt erfolgen ( DGUV Fachbereich Erste Hilfe, FAQ 1.4 ). Tipp: Eine Ausbildung hat denselben Umfang wie die Fortbildung (9 Unterrichtseinheiten) — im Zweifel könnt ihr statt der Fortbildung auch eine Ausbildung buchen. Ruft uns gern kurz an, dann schauen wir gemeinsam in die Bescheinigung.
+A: Nach Überschreiten der Zweijahresfrist wird nach der DGUV Regel 100-001 (Ziff. 4.8.3) in der Regel eine erneute Teilnahme an einer Erste-Hilfe-Ausbildung notwendig. Ob in eurem Fall eine Fortbildung genügt, klärt ihr vorab mit eurem Unfallversicherungsträger oder der zuständigen Stelle; wir beraten euch gern bei der Kurswahl. Ruft uns gern kurz an, dann schauen wir gemeinsam in die Bescheinigung.
 
 F: Bekomme ich eine Erinnerung vor Ablauf?
 A: Ja. Auf Wunsch erinnern wir rechtzeitig vor Ablauf der Frist — für einzelne Personen genauso wie für ganze Ersthelfer-Teams im Betrieb.
 
 F: Gilt meine Ausbildung nach einem Betriebswechsel weiter?
-A: Ja, die Ausbildung ist personengebunden und gilt weiter, solange die Zwei-Jahres-Frist nicht abgelaufen ist. Im neuen Betrieb meldet ihr euch einfach erneut als Ersthelfer:in; wurde die Frist überschritten, kann die Person zunächst weiter als Ersthelfer:in eingesetzt werden, die Fortbildung muss zum nächstmöglichen Zeitpunkt erfolgen ( DGUV Fachbereich Erste Hilfe, FAQ 1.4 ).
+A: Ja, die Ausbildung ist personengebunden und gilt weiter, solange die Zwei-Jahres-Frist nicht abgelaufen ist. Im neuen Betrieb meldet ihr euch einfach erneut als Ersthelfer:in. Nach Überschreiten der Zweijahresfrist wird nach der DGUV Regel 100-001 (Ziff. 4.8.3) in der Regel eine erneute Teilnahme an einer Erste-Hilfe-Ausbildung notwendig. Ob in eurem Fall eine Fortbildung genügt, klärt ihr vorab mit eurem Unfallversicherungsträger oder der zuständigen Stelle; wir beraten euch gern bei der Kurswahl.
 
 F: Rechnet die Unfallkasse den Kurs ab?
 A: Ob und in welcher Höhe dein Unfallversicherungsträger (Berufsgenossenschaft, Unfallkasse) die Kosten übernimmt, entscheidet der Träger. Wir sagen keine Kostenübernahme zu; bitte klär das vor der Buchung mit deinem Träger. Kontakt für Fragen: Telefon 05527 7487518, E-Mail info@erstehilfe-worbis.de.
@@ -197,12 +197,12 @@ https://www.erstehilfe-worbis.de/ratgeber/erste-hilfe-fuehrerschein-worbis/
 
 ### Betriebliche Ersthelfer: Was DGUV Vorschrift 1 verlangt
 Jeder Betrieb mit Beschäftigten muss Erste Hilfe organisieren. Diese Seite fasst zusammen, was § 26 der DGUV Vorschrift 1 zur Zahl der Ersthelfer und zur Fortbildung sagt.
-Quelle: DGUV Vorschrift 1 „Grundsätze der Prävention“ (§ 26 Erste Hilfe), DGUV Publikationen; § 23 SGB VII (Aus- und Fortbildung); DGUV Fachbereich Erste Hilfe: FAQ (u. a. Frage 1.4 zur überschrittenen Fortbildungsfrist); § 10 Arbeitsschutzgesetz (ArbSchG)
+Quelle: DGUV Vorschrift 1 „Grundsätze der Prävention“ (§ 26 Erste Hilfe), DGUV Publikationen; § 23 SGB VII (Aus- und Fortbildung); DGUV Regel 100-001, Ziff. 4.8.3; § 10 Arbeitsschutzgesetz (ArbSchG)
 https://www.erstehilfe-worbis.de/ratgeber/ersthelfer-betrieb-dguv-vorschrift-1/
 
 ### Erste-Hilfe-Fortbildung und Auffrischung: wann sie fällig ist
 Die Erste-Hilfe-Ausbildung ist kein Nachweis für immer, sobald ihr im Betrieb als Ersthelfer:in benannt seid. Hier steht, wann die Auffrischung fällig ist und was bei einer überschrittenen Frist gilt.
-Quelle: DGUV Vorschrift 1 „Grundsätze der Prävention“ (§ 26 Erste Hilfe), DGUV Publikationen; DGUV Fachbereich Erste Hilfe: FAQ (u. a. Frage 1.4 zur überschrittenen Fortbildungsfrist)
+Quelle: DGUV Vorschrift 1 „Grundsätze der Prävention“ (§ 26 Erste Hilfe), DGUV Publikationen; DGUV Regel 100-001, Ziff. 4.8.3
 https://www.erstehilfe-worbis.de/ratgeber/erste-hilfe-fortbildung-auffrischung/
 
 ### Erste Hilfe am Kind: Kurs für Eltern, Großeltern und Paten
@@ -267,7 +267,7 @@ https://www.erstehilfe-worbis.de/ratgeber/arbeitgeberpflichten-erste-hilfe-check
 
 ### Lehrkraft für Erste Hilfe werden: Qualifikation, Fortbildung und Lehrberechtigung
 Wer Erste-Hilfe-Kurse für Betriebe geben will, braucht eine Lehrberechtigung. Der DGUV Grundsatz 304-003 regelt, wie man sie erwirbt, verlängert und wiedererlangt. Hier die wichtigsten Punkte.
-Quelle: DGUV Grundsatz 304-003 „Aus- und Fortbildung von Lehrkräften in der Ersten Hilfe und für den betrieblichen Sanitätsdienst“ (April 2022), DGUV Publikationen; DGUV Fachbereich Erste Hilfe: FAQ (u. a. Frage 1.4 zur überschrittenen Fortbildungsfrist)
+Quelle: DGUV Grundsatz 304-003 „Aus- und Fortbildung von Lehrkräften in der Ersten Hilfe und für den betrieblichen Sanitätsdienst“ (April 2022), DGUV Publikationen
 https://www.erstehilfe-worbis.de/ratgeber/erste-hilfe-lehrkraft-werden-ausbilder/
 
 ### Ersthelfer, Brandschutzhelfer, Betriebssanitäter: Was ist der Unterschied?
@@ -277,7 +277,7 @@ https://www.erstehilfe-worbis.de/ratgeber/ersthelfer-brandschutzhelfer-betriebss
 
 ### Wie lange gilt der Erste-Hilfe-Kurs? Gültigkeit für Führerschein und Betrieb
 Ob eure Erste-Hilfe-Bescheinigung noch gilt, hängt davon ab, wofür ihr sie braucht. Für den Führerschein sagt das Gesetz etwas anderes als die Vorschrift für den Betrieb. Hier steht beides mit Fundstelle.
-Quelle: § 19 Fahrerlaubnis-Verordnung (FeV); § 76 Fahrerlaubnis-Verordnung (FeV), Nr. 11a; DGUV Vorschrift 1, § 26 „Zahl und Ausbildung der Ersthelfer“; DGUV Fachbereich Erste Hilfe: FAQ (u. a. Frage 1.4 zur überschrittenen Fortbildungsfrist); ASR A2.2 „Maßnahmen gegen Brände“, Nr. 7.3 Brandschutzhelfer, BAuA (PDF)
+Quelle: § 19 Fahrerlaubnis-Verordnung (FeV); § 76 Fahrerlaubnis-Verordnung (FeV), Nr. 11a; DGUV Vorschrift 1, § 26 „Zahl und Ausbildung der Ersthelfer“; DGUV Regel 100-001, Ziff. 4.8.3; ASR A2.2 „Maßnahmen gegen Brände“, Nr. 7.3 Brandschutzhelfer, BAuA (PDF)
 https://www.erstehilfe-worbis.de/ratgeber/ersthelfer-gueltigkeit-wie-lange-gilt-der-kurs/
 
 ## Wissen
