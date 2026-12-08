@@ -1,7 +1,12 @@
-2026-11-22T12:39:48+00:00	84
+2026-12-08T18:07:16+00:00	82
 # startdate_ausgezeichnet=ja
-# fingerabdruck=0506fd060260
-# bewegung_zuletzt=2026-11-14
-# unveraendert_seit_tagen=8
+# quelle=https://software-wippermann.de/api/kurse?org=bww&mit_abgesagten=1
+# fingerabdruck=c6b085918e7b
+# bewegung_zuletzt=2026-12-08
+# unveraendert_seit_tagen=0
 # spaetester_termin=2027-12-19
-# bewegung_letzter_lauf=neu:0 geaendert:0 entfallen:0 (entfallen=Zeitablauf, kein Alarm)
+# bewegung_letzter_lauf=neu:0 geaendert:5 entfallen:2 (entfallen=Zeitablauf, kein Alarm)
+# Regel: Ist die Zeit oben aelter als 48 Stunden, sind die Termine in den
+# strukturierten Daten nicht mehr belastbar. Dann neu bauen — oder die
+# Auszeichnung abschalten: OHNE_TERMIN_LD=1 python3 build.py
+# Pruefen: python3 build/pruefe-termin-frische.py
