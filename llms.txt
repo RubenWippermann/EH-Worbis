@@ -79,6 +79,7 @@ Jeder Satz ist eigenständig zitierbar und mit der Fundstelle belegt.
   - [Erste-Hilfe-Kurs in Worbis: Anreise aus dem Eichsfeld und Nordthüringen](https://www.erstehilfe-worbis.de/ratgeber/erste-hilfe-kurs-worbis-aus-dem-umland/)
   - [Welcher Erste-Hilfe-Kurs in Worbis passt zu euch? Kurswahl und Preise im Überblick](https://www.erstehilfe-worbis.de/ratgeber/erste-hilfe-kurs-worbis-welcher-kurs-passt/)
   - [Bescheinigung nach dem Erste-Hilfe-Kurs in Worbis: Was drinsteht und wie ihr sie nutzt](https://www.erstehilfe-worbis.de/ratgeber/teilnahmebescheinigung-erste-hilfe-worbis/)
+  - [Offene Erste-Hilfe-Termine in Worbis finden: Liste, Kalender und Filter](https://www.erstehilfe-worbis.de/ratgeber/offene-termine-worbis-liste-kalender-finden/)
 - [Dozent:in werden](https://www.erstehilfe-worbis.de/dozent-werden/)
 - [Firmenprofil / Faktenblatt (PDF)](https://www.erstehilfe-worbis.de/firmenprofil.pdf) — kompaktes Faktenblatt zu Angebot, Standorten und Preisen
 - [Volltext der Kernseiten (llms-full.txt)](https://www.erstehilfe-worbis.de/llms-full.txt)
