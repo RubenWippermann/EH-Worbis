@@ -94,3 +94,4 @@ button,input,select,textarea{font-family:inherit}
 .illu-card{background:none;border:0;border-radius:0;padding:0}
 .illu-card .illu{border-radius:var(--r-lg)}
 .illu-card .illu+.ki-hinweis,.illu-card>.ki-hinweis{margin-top:4px}
+.legal{overflow-wrap:anywhere}
