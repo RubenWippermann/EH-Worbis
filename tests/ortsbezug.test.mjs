@@ -16,3 +16,9 @@ test('keine Einsatzgebiete ohne Kursort: Südharz, Raum Göttingen, Südniedersa
 test('Inhouse-Seite nennt „bundesweit als Inhouse-Schulung in Betrieben“', () => {
   assert.match(readFileSync(join(R, 'inhouse-kurse/index.html'), 'utf8'), /bundesweit als Inhouse-Schulung in Betrieben/);
 });
+test('jede Ratgeberseite trägt den Medizin-Hinweis', () => {
+  const MED = 'Diese Seite dient der Information und ersetzt keine ärztliche Beratung oder Behandlung. Im Notfall sofort 112 wählen.';
+  const dirs = readdirSync(join(R, 'ratgeber')).filter((n) => statSync(join(R, 'ratgeber', n)).isDirectory());
+  assert.ok(dirs.length > 20);
+  for (const d of dirs) { const h = readFileSync(join(R, 'ratgeber', d, 'index.html'), 'utf8'); if (h.includes('http-equiv="refresh"')) continue; /* Weiterleitungs-Stub */ assert.ok(h.includes(MED), d); }
+});
