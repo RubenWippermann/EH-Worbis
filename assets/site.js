@@ -33,3 +33,9 @@ var d=document.createElement("details"),s=document.createElement("summary");d.cl
 function auf(){var t=location.hash&&document.getElementById(location.hash.slice(1));var d=t&&t.closest("details.mehr");if(d){d.open=true;t.scrollIntoView()}}
 auf();addEventListener("hashchange",auf);addEventListener("beforeprint",function(){document.querySelectorAll("details.mehr").forEach(function(d){d.open=true})})}
 document.readyState==="loading"?document.addEventListener("DOMContentLoaded",los):los()})();
+
+/* T-1545: vorgerenderte Terminzeilen mit Beginn vor heute ausblenden (nur Anzeige, keine Daten) */
+(function(){var M={Jan:0,Feb:1,"Mär":2,Apr:3,Mai:4,Jun:5,Jul:6,Aug:7,Sep:8,Okt:9,Nov:10,Dez:11},h=new Date();h.setHours(0,0,0,0);
+function los(){document.querySelectorAll("[data-prerendered] .termin-row").forEach(function(r){var b=r.querySelector(".termin-date b"),m=b&&/^(\d{1,2})\.\s*(\S{3})\S*\.?\s*(\d{4})/.exec(b.textContent.trim());
+if(m&&m[2] in M&&new Date(+m[3],M[m[2]],+m[1])<h)r.style.display="none"})}
+document.readyState==="loading"?document.addEventListener("DOMContentLoaded",los):los()})();
