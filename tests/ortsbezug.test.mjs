@@ -22,3 +22,11 @@ test('jede Ratgeberseite trägt den Medizin-Hinweis', () => {
   assert.ok(dirs.length > 20);
   for (const d of dirs) { const h = readFileSync(join(R, 'ratgeber', d, 'index.html'), 'utf8'); if (h.includes('http-equiv="refresh"')) continue; /* Weiterleitungs-Stub */ assert.ok(h.includes(MED), d); }
 });
+test('Ortsseiten ohne Angebot: noindex und nicht in sitemap.xml, Seiten bleiben', () => {
+  const sm = readFileSync(join(R, 'sitemap.xml'), 'utf8');
+  for (const s of ['bleicherode', 'dingelstaedt', 'heilbad-heiligenstadt', 'muehlhausen', 'niederorschel', 'nordhausen', 'teistungen']) {
+    assert.match(readFileSync(join(R, 'standorte', s, 'index.html'), 'utf8'), /<meta name="robots" content="noindex,follow">/, s);
+    assert.ok(!sm.includes(`/standorte/${s}/`), s + ' in sitemap');
+  }
+  assert.ok(sm.includes('/standorte/leinefelde-worbis/'));
+});
