@@ -102,3 +102,6 @@ button,input,select,textarea{font-family:inherit}
 .prose p>svg,.prose li>svg{display:inline-block;width:20px;height:20px;vertical-align:-4px;color:var(--brand);margin-right:2px}
 
 .haken-zeile{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 20px}.haken-zeile>span{display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
+
+/* Bildstil einheitlich (16.12.): alle Illustrationen ohne Rahmen, gleiche Ecke, Grund = Seitenhintergrund */
+.illu,.hero-kurs img{border-radius:var(--r-lg);border:0;box-shadow:none;background:none}
