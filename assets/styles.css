@@ -114,3 +114,4 @@ button,input,select,textarea{font-family:inherit}
 .loop-video-pause:before{content:"";position:absolute;left:16px;top:15px;width:4px;height:14px;background:currentColor;box-shadow:7px 0 0 currentColor}
 .loop-video-pause[data-state=pause]:before{left:17px;top:15px;width:0;height:0;background:none;box-shadow:none;border-left:11px solid currentColor;border-top:7px solid transparent;border-bottom:7px solid transparent}
 .loop-video-pause:focus-visible{outline:2px solid #fff;outline-offset:2px}
+.hero-kurs .loop-video{aspect-ratio:16/9;background:#fff;border-radius:0}.hero-kurs .loop-video img,.hero-kurs .loop-video video{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;display:block}
