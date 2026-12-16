@@ -1,4 +1,4 @@
-2026-12-16T19:51:39+00:00	78
+2026-12-16T21:43:30+00:00	78
 # startdate_ausgezeichnet=ja
 # quelle=https://software-wippermann.de/api/kurse?org=bww&mit_abgesagten=1
 # fingerabdruck=3e40df1aec8d

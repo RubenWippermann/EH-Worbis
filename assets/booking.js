@@ -167,7 +167,7 @@
       '" data-titel="' + esc(label(titelAnzeige(k.titel))) + '">' + inner + '<span class="termin-cta">Platz buchen →</span></a>';
   }
 
-  var EMPTY = '<p class="termine-empty">Für diesen Zeitraum sind gerade keine offenen Termine freigeschaltet. Neue Termine kommen laufend dazu — oder fragen Sie direkt einen <a href="/inhouse-kurse/">Kurs bei Ihnen vor Ort</a> an.</p>';
+  var EMPTY = '<p class="termine-empty">Für diesen Zeitraum sind gerade keine offenen Termine freigeschaltet. Neue Termine kommen laufend dazu — oder fragt direkt einen <a href="/inhouse-kurse/">Kurs bei euch vor Ort</a> an.</p>';
 
   /* ---------- Liste mit Filter und Kalender ---------- */
   /* ---------- Legende + Kalender-Monatsansicht ---------- */
@@ -317,7 +317,7 @@
         if (arten.length) list = list.filter(function (k) { return arten.indexOf(String(k.kursart || '')) !== -1; });
         if (!list.length) {
           el.innerHTML = arten.length
-            ? '<p class="termine-empty">Für dieses Format ist gerade kein offener Termin ausgeschrieben. Als Kurs bei Ihnen vor Ort jederzeit möglich — <a href="/inhouse-kurse/">Wunschtermin anfragen →</a></p>'
+            ? '<p class="termine-empty">Für dieses Format ist gerade kein offener Termin ausgeschrieben. Als Kurs bei euch vor Ort jederzeit möglich — <a href="/inhouse-kurse/">Wunschtermin anfragen →</a></p>'
             : EMPTY;
           return;
         }
@@ -325,7 +325,7 @@
           var auswahl = list;
           if (limit > 0) {
             var frei = list.filter(function (k) { return !zu(k); });
-            if (!frei.length) { el.innerHTML = '<p class="termine-empty">Diese Termine sind belegt — schreiben Sie uns, wir finden einen Platz: <a href="/inhouse-kurse/#anfrage">Anfragen →</a></p>'; return; }
+            if (!frei.length) { el.innerHTML = '<p class="termine-empty">Diese Termine sind belegt — schreib uns, wir finden einen Platz: <a href="/inhouse-kurse/#anfrage">Anfragen →</a></p>'; return; }
             auswahl = frei;
           }
           var zeigen = limit > 0 ? auswahl.slice(0, limit) : auswahl;
@@ -366,7 +366,7 @@
         if (!feld.id) feld.id = 'f' + Math.random().toString(36).slice(2, 8);
         var lab = form.querySelector('label[for="' + feld.id + '"]');
         var name = lab ? lab.textContent.replace('*', '').trim() : '';
-        var text = feld.type === 'checkbox' ? 'Bitte stimmen Sie zu, damit wir die Anfrage bearbeiten können.'
+        var text = feld.type === 'checkbox' ? 'Bitte stimmt zu, damit wir die Anfrage bearbeiten können.'
           : feld.type === 'email' && feld.value ? 'Bitte eine gültige E-Mail-Adresse angeben.'
           : name ? 'Bitte ' + name + ' angeben.' : 'Bitte ausfüllen.';
         var fehlerId = feld.id + '-fehler', fehler = document.getElementById(fehlerId);
@@ -424,9 +424,9 @@
                 (status && status.parentNode ? status.parentNode : form).appendChild(p);
               } catch (x) { /* ignorieren */ }
             };
-            var nlFehler = function () { meldung('Die Anmeldung zur E-Mail-Werbung hat nicht geklappt. Ihre Anfrage ist davon nicht betroffen. Bitte versuchen Sie es später noch einmal.'); };
+            var nlFehler = function () { meldung('Die Anmeldung zur E-Mail-Werbung hat nicht geklappt. Deine Anfrage ist davon nicht betroffen. Bitte versuche es später noch einmal.'); };
             if (!CFG.orgLead) {
-              meldung('Die Anmeldung zur E-Mail-Werbung ist hier nicht verfügbar. Ihre Anfrage ist davon nicht betroffen.');
+              meldung('Die Anmeldung zur E-Mail-Werbung ist hier nicht verfügbar. Deine Anfrage ist davon nicht betroffen.');
             } else {
               try {
                 fetch(API + '/api/newsletter', {
@@ -442,22 +442,22 @@
           .then(function (r) { httpStatus = r.status; return r.json().catch(function () { return {}; }); })
           .then(function (antwort) {
             if (antwort && antwort.ok) {
-              form.innerHTML = '<div class="form-success" tabindex="-1"><span class="form-success-ic">✓</span><h3>Danke — Ihre Anfrage ist da!</h3><p>Wir melden uns persönlich und zeitnah.' +
-                (antwort.ticket_id ? ' Ihre Vorgangsnummer: <b>' + esc(antwort.ticket_id) + '</b>.' : '') +
-                '</p><p class="muted">Dringend? Rufen Sie uns an: <a href="tel:' + TEL_HREF + '">' + TEL + '</a></p></div>';
+              form.innerHTML = '<div class="form-success" tabindex="-1"><span class="form-success-ic">✓</span><h3>Danke — eure Anfrage ist da!</h3><p>Wir melden uns persönlich und zeitnah.' +
+                (antwort.ticket_id ? ' Eure Vorgangsnummer: <b>' + esc(antwort.ticket_id) + '</b>.' : '') +
+                '</p><p class="muted">Dringend? Ruft uns an: <a href="tel:' + TEL_HREF + '">' + TEL + '</a></p></div>';
               form.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'center' });
               var ok = form.querySelector('.form-success'); if (ok) ok.focus();
               return;
             }
             var text;
             if (httpStatus === 429 || (antwort && antwort.error === 'too_many_requests')) text = 'Es sind gerade sehr viele Anfragen eingegangen. Bitte in etwa einer Stunde erneut versuchen — oder direkt anrufen: ' + TEL + '.';
-            else if (antwort && antwort.error === 'invalid_input') text = 'Bitte prüfen Sie die Pflichtfelder und die E-Mail-Adresse.';
+            else if (antwort && antwort.error === 'invalid_input') text = 'Bitte prüft die Pflichtfelder und die E-Mail-Adresse.';
             else text = 'Das hat leider nicht geklappt. Bitte erneut versuchen oder anrufen: ' + TEL + '.';
             if (status) { status.className = 'form-status is-error'; status.textContent = text; }
             if (knopf) { knopf.disabled = false; knopf.textContent = knopfText; }
           })
           .catch(function () {
-            if (status) { status.className = 'form-status is-error'; status.textContent = 'Wir haben keine Antwort erhalten. Ihre Anfrage ist möglicherweise angekommen. Bitte prüfen Sie Ihr Postfach oder rufen Sie uns an, bevor Sie erneut senden. Telefon: ' + TEL + '.'; }
+            if (status) { status.className = 'form-status is-error'; status.textContent = 'Wir haben keine Antwort erhalten. Deine Anfrage ist möglicherweise angekommen. Bitte prüf dein Postfach oder ruf uns an, bevor du erneut sendest. Telefon: ' + TEL + '.'; }
             if (knopf) { knopf.disabled = false; knopf.textContent = knopfText; }
           });
       });
@@ -476,7 +476,7 @@
       '<div class="field"><label for="wlTel">Telefon</label><input id="wlTel" name="telefon" type="tel" autocomplete="tel"></div>' +
       '<input class="hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">' +
       '<button class="btn primary block" type="submit">Auf die Warteliste setzen</button>' +
-      '<p class="muted" style="font-size:var(--fs-klein);margin-top:12px">Wir verwenden Ihre Angaben nur, um Sie zu benachrichtigen, wenn ein Platz frei wird (Art. 6 Abs. 1 lit. b DSGVO). Mehr dazu in der <a href="/datenschutz/">Datenschutzerklärung</a>.</p>' +
+      '<p class="muted" style="font-size:var(--fs-klein);margin-top:12px">Wir verwenden deine Angaben nur, um dich zu benachrichtigen, wenn ein Platz frei wird (Art. 6 Abs. 1 lit. b DSGVO). Mehr dazu in der <a href="/datenschutz/">Datenschutzerklärung</a>.</p>' +
       '<p class="form-status" aria-live="polite"></p></form></div>';
     document.body.appendChild(m);
     var ausloeser = null;
