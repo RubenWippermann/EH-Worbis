@@ -140,4 +140,3 @@ button,input,select,textarea{font-family:inherit}
 :root .eyebrow::before{content:none}
 :root .eyebrow{font-weight:620}
 :root .section-head h2::after,:root .fx-progress{background:var(--cta-a)}
-{text-transform:none;letter-spacing:0}
