@@ -117,3 +117,7 @@ button,input,select,textarea{font-family:inherit}
 .hero-kurs .loop-video{aspect-ratio:16/9;background:#fff;border-radius:0}.hero-kurs .loop-video img,.hero-kurs .loop-video video{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;display:block}
 
 .kurs-film{position:relative;margin:clamp(20px,3vw,32px) 0 0;width:min(560px,100%);aspect-ratio:1112/834;overflow:hidden;border-radius:var(--r-lg,18px);background:#fff}.kurs-film img,.kurs-film-video{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}.kurs-film-pause{position:absolute;left:8px;bottom:8px;width:44px;height:44px;border:0;border-radius:50%;background:#000000ad;color:#fff;cursor:pointer;padding:0}.kurs-film-pause:before{content:"";position:absolute;left:16px;top:15px;width:4px;height:14px;background:currentColor;box-shadow:7px 0 0 currentColor}.kurs-film-pause[data-state=pause]:before{left:17px;width:0;height:0;background:none;box-shadow:none;border-left:11px solid currentColor;border-top:7px solid transparent;border-bottom:7px solid transparent}.kurs-film-pause:focus-visible{outline:2px solid #fff;outline-offset:2px}
+
+/* a11y 18.12.: Tippflaeche >=44 px */
+.chip{min-height:44px}
+.consent{min-height:44px}
