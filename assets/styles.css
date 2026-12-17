@@ -121,3 +121,6 @@ button,input,select,textarea{font-family:inherit}
 /* a11y 18.12.: Tippflaeche >=44 px */
 .chip{min-height:44px}
 .consent{min-height:44px}
+
+/* a11y 18.12.: Telefonlink im dunklen Hero (immer dunkel, auch im hellen Schema) in Band-Token-Farbe: Kontrast >=4,5:1 */
+.hero-sub a:not(.btn){color:var(--band-ink);text-decoration:underline;text-underline-offset:3px}
