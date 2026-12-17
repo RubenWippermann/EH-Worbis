@@ -50,6 +50,7 @@ Jeder Satz ist eigenständig zitierbar und mit der Fundstelle belegt.
 
 ## Wichtige Seiten
 - [Offene Termine buchen](https://www.erstehilfe-worbis.de/offene-kurse/)
+- [Platz anfragen](https://www.erstehilfe-worbis.de/termine/): Termin wählen und den Platz hier anfragen, die Bestätigung kommt per E-Mail
 - [Kurs vor Ort anfragen](https://www.erstehilfe-worbis.de/inhouse-kurse/)
 - [BG/UK-Abrechnung](https://www.erstehilfe-worbis.de/bg-uk-abrechnung/)
 - [Ratgeber](https://www.erstehilfe-worbis.de/ratgeber/)
