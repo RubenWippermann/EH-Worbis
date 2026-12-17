@@ -6,6 +6,16 @@
   var QUELLE = CFG.quelle || 'erstehilfe-worbis';
   var liste = document.getElementById('liste'), betreff = document.getElementById('f-betreff');
   if (!liste || !betreff) return;
+  // Ohne gewählten Termin nicht absenden (readonly-Felder werden von der Browser-Prüfung ausgenommen);
+  // Capture-Phase, damit der Handler von booking.js nicht mehr läuft.
+  var form = betreff.form;
+  if (form) form.addEventListener('submit', function (e) {
+    if (!betreff.value) {
+      e.preventDefault(); e.stopImmediatePropagation();
+      var st = form.querySelector('.form-status');
+      if (st) { st.className = 'form-status is-error'; st.textContent = 'Bitte wähle zuerst oben einen Termin.'; }
+    }
+  }, true);
   function el(t, x, c) { var e = document.createElement(t); if (x) e.textContent = x; if (c) e.className = c; return e; }
   function pad(n) { return (n < 10 ? '0' : '') + n; }
   var d = new Date(), heute = d.getFullYear() + '-' + pad(d.getMonth() + 1) + '-' + pad(d.getDate());
