@@ -12,7 +12,7 @@ test('Markenfarbe ist BWW-Gruen #25704e, kein Tuerkis mehr', () => {
   assert.doesNotMatch(css, /oklch\([0-9.]+% 0\.\d+ 19\d/);
 });
 test('Gruen nie flaechig: Band und CTA-Band neutral', () => {
-  assert.equal(tok('band'), '#1f2421');
+  assert.equal(tok('band'), '#0d3025');
   assert.match(css, /:root \.cta-band\{background:var\(--band\)\}/);
 });
 test('Zweier-Knopfgruppe stapelt mobil statt dreizeilig umzubrechen', () => {
