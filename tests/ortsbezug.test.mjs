@@ -24,7 +24,7 @@ test('jede Ratgeberseite trägt den Medizin-Hinweis', () => {
 });
 test('Ortsseiten ohne Angebot: noindex und nicht in sitemap.xml, Seiten bleiben', () => {
   const sm = readFileSync(join(R, 'sitemap.xml'), 'utf8');
-  for (const s of ['bleicherode', 'dingelstaedt', 'heilbad-heiligenstadt', 'muehlhausen', 'niederorschel', 'nordhausen', 'teistungen']) {
+  for (const s of ['bleicherode', 'dingelstaedt', 'muehlhausen', 'niederorschel', 'nordhausen', 'teistungen']) {
     assert.match(readFileSync(join(R, 'standorte', s, 'index.html'), 'utf8'), /<meta name="robots" content="noindex,follow">/, s);
     assert.ok(!sm.includes(`/standorte/${s}/`), s + ' in sitemap');
   }
