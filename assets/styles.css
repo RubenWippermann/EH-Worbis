@@ -130,7 +130,7 @@ button,input,select,textarea{font-family:inherit}
 :root:root:root,:root[data-theme]:root{--sh-1:none;--sh-2:0 1px 2px rgba(0,0,0,.08);--sh-3:0 1px 2px rgba(0,0,0,.08);--sh-brand:none;--r:12px;--r-lg:12px;--r-xl:12px;--r-sm:8px}
 :root .hero h1 .hl,:root[data-theme=dark] .hero h1 .hl,:root:not([data-theme=light]) .hero h1 .hl,:root[data-theme=light] .hero h1 .hl,:root h1 .hl,:root h2 .hl{background:none;background-image:none;-webkit-background-clip:border-box;background-clip:border-box;-webkit-text-fill-color:currentColor;color:inherit}
 :root .hero::before,:root .hero::after,:root .cta-band::after,:root .hero-panel::before{background:none;background-image:none;content:none}
-:root .nav-cta,:root .nav-cta:hover,:root .btn.primary,:root .sticky-cta a.pri,:root a.termin-row:hover .termin-cta{background:var(--cta-a)}
+:root .nav-cta,:root .nav-cta:hover{color:#fff!important}:root .nav-cta,:root .nav-cta:hover,:root .btn.primary,:root .sticky-cta a.pri,:root a.termin-row:hover .termin-cta{background:var(--cta-a)}
 :root ol.schritte>li>b,:root .step::before{background:var(--cta-a)}
 :root .cta-band{background:var(--band)}
 :root .illu-card,:root .finder-card,:root .illu-band .illu{background:var(--bg-tint)}
