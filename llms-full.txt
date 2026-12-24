@@ -2,7 +2,7 @@
 
 > BWW UG (haftungsbeschränkt). Erste-Hilfe-Kurse in Leinefelde-Worbis, im Eichsfeld und in Nordthüringen.
 
-Stand: Terminliste vom 23.12.2026 (täglich neu abgerufen).
+Stand: Terminliste vom 24.12.2026 (täglich neu abgerufen).
 
 ## Kursformate
 
@@ -192,9 +192,9 @@ Wer den Führerschein macht, muss eine Schulung in Erster Hilfe nachweisen. Hier
 Quelle: § 19 Fahrerlaubnis-Verordnung (FeV); DGUV Grundsatz 304-001 „Ermächtigung von Stellen für die Aus- und Fortbildung in der Ersten Hilfe“, DGUV Publikationen
 https://www.erstehilfe-worbis.de/ratgeber/erste-hilfe-fuehrerschein-worbis/
 
-### Betriebliche Ersthelfer: Was DGUV Vorschrift 1 verlangt
-Jeder Betrieb mit Beschäftigten muss Erste Hilfe organisieren. Diese Seite fasst zusammen, was § 26 der DGUV Vorschrift 1 zur Zahl der Ersthelfer und zur Fortbildung sagt.
-Quelle: DGUV Vorschrift 1 „Grundsätze der Prävention“ (§ 26 Erste Hilfe), DGUV Publikationen; § 23 SGB VII (Aus- und Fortbildung); DGUV Regel 100-001, Ziff. 4.8.3; § 10 Arbeitsschutzgesetz (ArbSchG)
+### DGUV Vorschrift 1: Ersthelfer im Betrieb, Anzahl und Ausbildung
+Nach § 26 DGUV Vorschrift 1 braucht ein Betrieb ab zwei anwesenden Versicherten mindestens einen Ersthelfer; bei mehr als 20 Anwesenden sind es 5 % in Verwaltung und Handel und 10 % in sonstigen Betrieben. In Kindertageseinrichtungen ist es einer je Kindergruppe. Ausgebildet wird bei einer ermächtigten Stelle, neun Unterrichtseinheiten an einem Tag.
+Quelle: DGUV Vorschrift 1, § 26 „Zahl und Ausbildung der Ersthelfer“; DGUV Regel 100-001 „Grundsätze der Prävention“, Abschnitt 4.8 (Ausgabe Juni 2025); DGUV Fachbereich Erste Hilfe: Fragen und Antworten für Unternehmen; § 10 Arbeitsschutzgesetz (ArbSchG); § 23 SGB VII (Aus- und Fortbildung)
 https://www.erstehilfe-worbis.de/ratgeber/ersthelfer-betrieb-dguv-vorschrift-1/
 
 ### Erste-Hilfe-Fortbildung und Auffrischung: wann sie fällig ist
@@ -208,8 +208,8 @@ Quelle: DGUV Grundsatz 304-001 „Ermächtigung von Stellen für die Aus- und Fo
 https://www.erstehilfe-worbis.de/ratgeber/erste-hilfe-am-kind/
 
 ### Übernimmt die Berufsgenossenschaft die Kosten für den Erste-Hilfe-Kurs?
-Ob und in welcher Höhe ein Unfallversicherungsträger (Berufsgenossenschaft, Unfallkasse) die Kosten eines Erste-Hilfe-Kurses übernimmt, entscheidet der Träger. Je nach Träger ist vor dem Kurs ein Antrag oder eine Anmeldung nötig. Wir sagen keine Kostenübernahme zu; klärt das bitte vorab mit eurem Träger. Ob ihr den Kurs selbst bezahlt oder ein Träger Kosten übernimmt, hängt davon ab, warum ihr ihn besucht. Diese Seite trennt die beiden Fälle.
-Quelle: § 23 SGB VII (Aus- und Fortbildung); DGUV Vorschrift 1 „Grundsätze der Prävention“ (§ 26 Erste Hilfe), DGUV Publikationen
+Für den Führerschein oder privat zahlst du den Kurs selbst. Bei benannten betrieblichen Ersthelfern kann der Unfallversicherungsträger (Berufsgenossenschaft, Unfallkasse) die Lehrgangsgebühren übernehmen; ob und in welcher Höhe, entscheidet der Träger. Wir sagen keine Kostenübernahme zu; klärt das bitte vorab mit eurem Träger.
+Quelle: § 23 SGB VII (Aus- und Fortbildung); DGUV Vorschrift 1, § 26 „Zahl und Ausbildung der Ersthelfer“; DGUV Fachbereich Erste Hilfe: Fragen und Antworten für Unternehmen; DGUV Fachbereich Erste Hilfe: Verfahren der einzelnen Träger zur Kostenübernahme
 https://www.erstehilfe-worbis.de/ratgeber/kosten-erste-hilfe-kurs-berufsgenossenschaft/
 
 ### Erste Hilfe in Kita und Hort: Kurs für Erzieher:innen und Lehrkräfte
@@ -237,9 +237,9 @@ Betriebliche Ersthelfer dürfen nicht bei jedem Anbieter ausgebildet werden. DGU
 Quelle: DGUV Vorschrift 1 „Grundsätze der Prävention“ (§ 26 Erste Hilfe), DGUV Publikationen; DGUV Grundsatz 304-001 „Ermächtigung von Stellen für die Aus- und Fortbildung in der Ersten Hilfe“, DGUV Publikationen; § 23 SGB VII (Aus- und Fortbildung); DGUV Fachbereich Erste Hilfe: Ermächtigung von Ausbildungsstellen
 https://www.erstehilfe-worbis.de/ratgeber/ermaechtigte-ausbildungsstaette-erste-hilfe/
 
-### Brandschutzhelfer oder Ersthelfer? Unterschied, Zahl und Auffrischung im Betrieb
-Viele Betriebe verwechseln beides oder meinen, ein Kurs decke beide Aufgaben ab. Brandschutzhelfer und Ersthelfer haben unterschiedliche Rechtsgrundlagen, unterschiedliche Zahlen und unterschiedliche Fristen.
-Quelle: ASR A2.2 „Maßnahmen gegen Brände“, Nr. 7.3 Brandschutzhelfer, BAuA (PDF); § 10 Arbeitsschutzgesetz (ArbSchG); DGUV Vorschrift 1 „Grundsätze der Prävention“ (§ 26 Erste Hilfe), DGUV Publikationen
+### Ersthelfer und Brandschutzhelfer: Unterschied, Anzahl und Ausbildung
+Ersthelfer versorgen Verletzte und Erkrankte, Brandschutzhelfer bekämpfen Entstehungsbrände. Beide Aufgaben muss der Arbeitgeber besetzen, und für jede gibt es eine eigene Ausbildung: neun Unterrichtseinheiten Erste Hilfe, dazu eine Unterweisung mit Löschübung für den Brandschutz.
+Quelle: ASR A2.2 „Maßnahmen gegen Brände“, Nr. 7.3 Brandschutzhelfer, BAuA (PDF); § 10 Arbeitsschutzgesetz (ArbSchG); DGUV Vorschrift 1, § 26 „Zahl und Ausbildung der Ersthelfer“; DGUV Regel 100-001 „Grundsätze der Prävention“, Abschnitt 4.8 (Ausgabe Juni 2025)
 https://www.erstehilfe-worbis.de/ratgeber/brandschutzhelfer-oder-ersthelfer/
 
 ### Betriebssanitäter: ab wann Pflicht, wie ausgebildet und wie oft fortgebildet?
@@ -268,7 +268,7 @@ Quelle: DGUV Grundsatz 304-003 „Aus- und Fortbildung von Lehrkräften in der E
 https://www.erstehilfe-worbis.de/ratgeber/erste-hilfe-lehrkraft-werden-ausbilder/
 
 ### Ersthelfer, Brandschutzhelfer, Betriebssanitäter: Was ist der Unterschied?
-Im Betrieb tauchen drei Rollen auf, die leicht verwechselt werden. Sie haben unterschiedliche Aufgaben, Rechtsgrundlagen und Fristen. Die Übersicht hilft bei der Planung.
+Im Betrieb tauchen drei Rollen auf, die leicht verwechselt werden. Sie haben unterschiedliche Aufgaben, Rechtsgrundlagen und Fristen. Die Übersicht zeigt vor allem, wann zu Ersthelfern und Brandschutzhelfern auch Betriebssanitäter kommen.
 Quelle: DGUV Vorschrift 1, § 26 „Zahl und Ausbildung der Ersthelfer“; DGUV Vorschrift 1, § 27 „Zahl und Ausbildung der Betriebssanitäter“; ASR A2.2 „Maßnahmen gegen Brände“, Nr. 7.3 Brandschutzhelfer, BAuA (PDF)
 https://www.erstehilfe-worbis.de/ratgeber/ersthelfer-brandschutzhelfer-betriebssanitaeter-vergleich/
 

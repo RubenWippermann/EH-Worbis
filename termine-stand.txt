@@ -1,9 +1,9 @@
-2026-12-23T10:30:19+00:00	76
+2026-12-24T16:19:29+00:00	76
 # startdate_ausgezeichnet=ja
 # quelle=https://software-wippermann.de/api/kurse?org=bww&mit_abgesagten=1
 # fingerabdruck=9c1c8fd96c62
 # bewegung_zuletzt=2026-12-22
-# unveraendert_seit_tagen=1
+# unveraendert_seit_tagen=2
 # spaetester_termin=2027-12-19
 # bewegung_letzter_lauf=neu:0 geaendert:0 entfallen:0 (entfallen=Zeitablauf, kein Alarm)
 # Regel: Ist die Zeit oben aelter als 48 Stunden, sind die Termine in den
