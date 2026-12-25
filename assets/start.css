@@ -1,0 +1,226 @@
+/* Startseite erstehilfe-worbis.de (25.12.2026). Steht für sich, styles.css lädt hier nicht. Farben: nur die Werte aus styles.css. */
+@font-face{font-family:"Work Sans";src:url(/assets/fonts/work-sans-700.woff2) format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:"Work Sans Ersatz";src:local("Arial Bold"),local("Arial-BoldMT");font-weight:700;size-adjust:103.82%;ascent-override:89.58%;descent-override:23.41%;line-gap-override:0%}
+@font-face{font-family:InterVar;src:url(/assets/fonts/inter-var.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:"InterVar Fallback";src:local("Arial"),local("Helvetica Neue"),local("Helvetica");size-adjust:107.4%;ascent-override:90.2%;descent-override:22.5%;line-gap-override:0%}
+:root{--bg:#fff;--ink:#0d3025;--leise:#5b6e64;--linie:#d9e5dd;--link:#25704e;--gruen:#25704e;--dunkel:#1a5439;--hell:#8bbf73;--rand:#25704e;--titel:"Work Sans","Work Sans Ersatz",Arial,sans-serif;
+--ink-2:var(--ink);--muted:var(--leise);--brand-lo:var(--link);--card:var(--bg);--line:var(--linie);--r:6px;--r-lg:6px;--fs-text:15px;color-scheme:light}
+:root[data-theme=dark]{--bg:#0d3025;--ink:#f7fbf5;--leise:#d9e5dd;--linie:#4d7b60;--link:#8bbf73;--rand:#8bbf73;color-scheme:dark}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0d3025;--ink:#f7fbf5;--leise:#d9e5dd;--linie:#4d7b60;--link:#8bbf73;--rand:#8bbf73;color-scheme:dark}}
+*,*:before,*:after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:96px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 InterVar,"InterVar Fallback",Arial,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
+img,video,svg{display:block;max-width:100%;height:auto}
+h1,h2,h3,p,ul,ol,dl,dd,figure,blockquote{margin:0;padding:0}
+h1,h2,h3,.preis,dt,.stimme.gross blockquote{font-family:var(--titel);font-weight:700}
+h1{font-size:clamp(38px,4.25vw,54px);line-height:1.04;letter-spacing:-.025em}
+h2{font-size:clamp(27px,2.9vw,38px);line-height:1.15;letter-spacing:-.015em;text-wrap:balance}
+h3{font-size:21px;line-height:1.25}
+a{color:var(--link);text-underline-offset:.18em;text-decoration-thickness:1px}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:3px solid var(--rand);outline-offset:3px;border-radius:2px}
+[hidden]{display:none!important}
+.wrap{width:100%;max-width:1280px;margin-inline:auto;padding-inline:48px}
+.skip{position:absolute;left:-9999px;top:0;z-index:20;padding:12px 18px;background:var(--gruen);color:#fff}.skip:focus{left:0}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.klein{font-size:15px;line-height:1.5;color:var(--leise);max-width:70ch}
+.vorspann{font-size:19px;line-height:1.5}
+.liste{list-style:none}.liste li{padding:12px 0;border-top:1px solid var(--linie)}.liste li:last-child{border-bottom:1px solid var(--linie)}
+
+/* Knöpfe */
+.knoepfe{display:flex;flex-wrap:wrap;gap:12px}
+.kn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:10px 22px;border:2px solid var(--gruen);border-radius:6px;background:var(--gruen);color:#fff;font-weight:700;line-height:1.25;text-align:center;text-decoration:none}
+.kn:hover{background:var(--dunkel);border-color:var(--dunkel)}
+.kn2{background:none;border-color:var(--rand);color:var(--link)}
+.kn2:hover{background:var(--gruen);border-color:var(--gruen);color:#fff}
+
+/* Kopf */
+.site-header{position:sticky;top:0;z-index:10;background:var(--bg);border-bottom:1px solid transparent}
+.site-header.is-stuck{border-color:var(--linie)}
+.nav{display:flex;align-items:center;gap:8px;height:80px;max-width:1280px;margin-inline:auto;padding-inline:48px}
+.brand{display:flex;align-items:center;gap:11px;min-height:44px;color:var(--ink);text-decoration:none;line-height:1.15}
+.brand img{width:48px}
+.brand b{display:block;font:700 19px/1.15 var(--titel)}.brand small{display:block;font-size:14px;color:var(--leise)}
+.nav-links{display:flex;margin-left:auto}
+.nav-links .nur-klein{display:none}
+.nav-links a{display:flex;align-items:center;min-height:44px;padding:0 11px;color:var(--ink);font-size:16px;font-weight:560;text-decoration:none}
+.nav-links a:hover{text-decoration:underline}
+.kopf-tel{display:flex;align-items:center;min-height:44px;margin-left:12px;font-weight:700;text-decoration:none;white-space:nowrap;font-variant-numeric:tabular-nums}
+.menu-toggle{display:none;min-height:44px;min-width:44px;margin-left:auto;padding:0 12px;border:2px solid var(--rand);border-radius:6px;background:none;color:var(--link);font:700 16px/1 InterVar,"InterVar Fallback",Arial,sans-serif}
+
+/* Hero: drei Leute gehen auf der oberen Lage zur Kursraumtür */
+.hero-raster{display:grid;grid-template-columns:minmax(0,1fr) 590px;grid-template-rows:1fr auto;column-gap:24px}
+.hero-text{padding-top:28px}
+.hero .vorspann{max-width:33em;margin:20px 0 26px}
+.ankunft{grid-column:2;grid-row:1/3;align-self:end;width:590px;margin-bottom:-6px;position:relative;z-index:2}
+.termine-titel{align-self:end;padding:20px 0 12px;font-size:21px;letter-spacing:0}
+@property --auf{syntax:"<percentage>";inherits:true;initial-value:100%}
+@keyframes wickeln{from{--auf:0%}}
+.lage{position:relative;min-height:160px;overflow:hidden}
+@media(prefers-reduced-motion:no-preference){.lage{animation:wickeln .85s cubic-bezier(.3,.1,.2,1) .12s backwards}}
+.termin-row{position:relative;display:grid;grid-template-columns:184px minmax(0,1fr) auto auto;align-items:center;column-gap:24px;min-height:76px;padding-block:8px;max-width:1280px;margin-inline:auto;padding-inline:48px;color:#fff;text-decoration:none}
+.termin-row:before{content:"";position:absolute;z-index:-1;inset:0 26px 0 calc(50% - 50vw);clip-path:polygon(0 0,100% 0,calc(100% - 11px) 100%,0 100%);
+background:linear-gradient(transparent 5px,#fff9 5px 6.5px,transparent 6.5px calc(100% - 6.5px),#fff9 calc(100% - 6.5px) calc(100% - 5px),transparent calc(100% - 5px)),repeating-linear-gradient(90deg,#ffffff14 0 1.2px,transparent 1.2px 4.4px),var(--gruen)}
+.termine-rows{position:relative;z-index:0}
+/* untere Lage: liegt unter der oberen, ragt am Schnitt ein Stück hervor und wickelt sich beim Laden einmal ab */
+.termin-row:nth-child(1){z-index:1}
+.termin-row:nth-child(2){min-height:84px;color:#0d3025}
+.termin-row:nth-child(2):before{inset:-30px 8px 0 calc(50% - 50vw);background:linear-gradient(transparent calc(100% - 6.5px),#fffc calc(100% - 6.5px) calc(100% - 5px),transparent calc(100% - 5px)),repeating-linear-gradient(90deg,#ffffff2b 0 1.2px,transparent 1.2px 4.4px),var(--hell);
+clip-path:polygon(0 0,var(--auf,100%) 0,calc(var(--auf,100%) - 16px) 100%,0 100%)}
+.termin-streifen,.termin-art{display:none!important}
+.termin-row b{display:block}.termin-row small{font-size:15px;line-height:1.4}
+.termin-date b,.termin-meta b{font:700 26px/1.1 var(--titel);letter-spacing:-.01em;font-variant-numeric:tabular-nums}
+.termin-meta b,.termin-cta{white-space:nowrap}
+.termin-info b{font:700 20px/1.2 var(--titel)}
+.termin-info small+small:before{content:", "}
+.termin-meta{text-align:right}
+.termin-cta{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 18px;border:0;border-radius:6px;background:#fff;color:#1a5439;font:700 17px/1.2 InterVar,"InterVar Fallback",Arial,sans-serif;white-space:nowrap}
+.termin-row:nth-child(2) .termin-cta{background:#1a5439;color:#fff}
+a.termin-row:hover .termin-cta{text-decoration:underline}
+a.termin-row:focus-visible{outline:0}a.termin-row:focus-visible .termin-cta{outline:3px solid #0d3025;outline-offset:3px;box-shadow:0 0 0 3px #fff}
+.termine-empty{max-width:1280px;margin-inline:auto;padding:24px 48px}
+.lage-fuss{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,590px);gap:24px;padding-top:20px;font-size:15px;line-height:1.5;color:var(--leise)}
+.lage-fuss a{display:inline-flex;align-items:center;min-height:44px;margin-top:-10px;font-size:17px;font-weight:700}
+.lage-fuss .zahl{margin-left:18px;white-space:nowrap}.zahl b{display:inline-block;min-width:1.4em;text-align:right;font-variant-numeric:tabular-nums}
+html:not(.js) .zahl{display:none}
+
+section+section{margin-top:112px}
+
+/* Kurstag */
+.tag-raster{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);column-gap:56px;align-items:end;margin-top:32px}
+.ablauf>div{padding:18px 0 20px;border-top:1px solid var(--linie)}
+dt{font-size:26px;line-height:1.15;letter-spacing:-.01em;color:var(--link);margin-bottom:6px}
+.film{position:relative;margin-right:min(-48px,calc((1280px - 100vw)/2 - 48px));aspect-ratio:960/432;border-bottom:1px solid var(--rand)}
+.film img,.film video{position:absolute;inset:0;width:100%;height:100%}
+.film video{opacity:0}.film.laeuft video{opacity:1}.film.laeuft img{opacity:0}
+.film-pause{position:absolute;left:0;top:calc(100% + 6px);min-height:44px;padding:0;border:0;background:none;color:var(--link);font:inherit;font-size:15px;text-decoration:underline;text-underline-offset:.18em;cursor:pointer}
+.ortstext{columns:2;column-gap:56px;margin-top:64px;padding-top:24px;border-top:1px solid var(--linie)}
+
+/* Kurse: Preistafel */
+.kurse .vorspann{margin-top:12px;max-width:38em}
+.preistafel{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);column-gap:56px;margin-top:40px}
+.preis{font-size:clamp(88px,10.6vw,136px);line-height:.95;letter-spacing:-.05em;color:var(--link);font-variant-numeric:tabular-nums;margin-left:-.05em}
+.preisgruppe ul{list-style:none;margin-top:22px;border-top:3px solid var(--rand)}
+.preisgruppe li{padding:8px 0 16px;border-bottom:1px solid var(--linie)}
+.preisgruppe h3 a{display:inline-flex;align-items:center;min-height:44px}
+.preisgruppe .ue{font-size:15px;color:var(--leise)}
+.preisgruppe .klein{margin-top:16px}
+.preisgruppe:nth-child(2) li{display:grid;grid-template-columns:minmax(0,1fr) 250px;column-gap:24px}
+.preisgruppe:nth-child(2) li p:not(.ue){grid-column:1}
+.preisgruppe:nth-child(2) .ue{grid-column:2;grid-row:1/3;padding-top:10px;text-align:right}
+.tafel-fuss{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px 56px;margin-top:28px;justify-items:start}
+
+/* Team */
+.team-raster{display:grid;grid-template-columns:minmax(0,560px) minmax(0,1fr);gap:72px;align-items:center}
+.team-raster>img{border-bottom:1px solid var(--rand)}
+.team h2+p{margin:16px 0 20px}
+.team details{margin-bottom:24px}
+summary{display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:52px;padding:12px 0;border-bottom:1px solid var(--linie);font-weight:700;cursor:pointer;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"";flex:none;width:10px;height:10px;margin-right:4px;border:solid var(--rand);border-width:0 2px 2px 0;transform:translateY(-3px) rotate(45deg)}
+details[open]>summary:after{transform:translateY(3px) rotate(225deg)}
+details>div{padding:14px 0 18px;max-width:66ch}
+details ol{padding-left:1.3em}details ol li{margin-bottom:8px}
+
+/* Region */
+.region-raster{display:grid;grid-template-columns:460px minmax(0,1fr);column-gap:104px;align-items:end}
+.region-text p{margin:14px 0 28px}
+.wege{list-style:none;border-bottom:1px solid var(--rand)}
+.wege li{display:flex;justify-content:space-between;align-items:baseline;gap:16px;border-top:1px solid var(--linie)}
+.wege li:first-child{border-top:0}
+.wege a{display:inline-flex;align-items:center;min-height:55px;font:700 24px/1.15 var(--titel);letter-spacing:-.01em;text-decoration:none}
+.wege a:hover{text-decoration:underline}
+.wege span{text-align:right;color:var(--leise);font-size:16px;line-height:1.3}
+.region-text img{border-bottom:1px solid var(--rand);width:100%}
+
+/* Ruben */
+.ruben-raster{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:72px;align-items:center}
+.ruben-raster>div{order:-1}
+.ruben figure img{width:100%;border-radius:6px}
+.ruben blockquote{margin-top:18px;font:700 26px/1.25 var(--titel);letter-spacing:-.01em}
+figcaption{margin-top:8px;font-size:15px;color:var(--leise)}
+.ruben h2+p{margin:16px 0 20px}.ruben .klein{margin-top:14px}.ruben .kn{margin-top:20px}
+
+/* Stimmen */
+.stimme.gross{margin-top:28px}
+.stimme.gross blockquote{font-size:clamp(30px,4.3vw,56px);line-height:1.1;letter-spacing:-.025em;max-width:21em;text-wrap:balance}
+.stimme blockquote:before{content:"„"}.stimme blockquote:after{content:"“"}
+.stimmen-reihe{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr) minmax(0,1fr);gap:40px;margin-top:40px;padding-top:24px;border-top:1px solid var(--linie)}
+
+/* Fragen */
+.fragen-raster{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:56px}
+.fragen h3{margin-top:36px}
+.ratgeber{list-style:none;margin:8px 0}.ratgeber a,.fragen h3~p a{display:block;padding:11px 0}
+.faq details:first-child summary{border-top:1px solid var(--linie)}
+
+/* Fuß */
+.site-footer{margin-top:112px;border-top:1px solid var(--linie);padding:48px 0 32px;font-size:15px}
+.foot-grid{display:grid;grid-template-columns:1.5fr 1.25fr .85fr 1.2fr;gap:40px}
+.foot-brand>p{margin:14px 0;max-width:34ch}
+.foot-h{font-weight:700}
+.foot-col a,.foot-contact>*{display:flex;align-items:center;min-height:44px;line-height:1.35}
+.foot-col a{color:var(--ink);text-decoration-color:var(--rand)}
+.foot-contact svg{flex:none;width:20px;height:20px;margin-right:8px}
+.foot-bewerten{margin-top:24px!important}
+.foot-bottom{margin-top:20px;color:var(--leise)}
+.foot-ki{font-size:15px!important}
+.foot-legal{max-width:80ch}
+.foot-bottom nav{display:flex;flex-wrap:wrap;gap:0 20px;margin-top:12px}
+.foot-bottom nav a,.foot-bottom nav button{display:inline-flex!important;align-items:center;min-width:44px;min-height:44px;margin:0!important;padding:0!important}
+.foot-bottom nav button{text-decoration:underline}
+body #eh-assistent .eha-knopf,body #eh-assistent .eha-senden{background:var(--gruen);border:2px solid #fff;box-shadow:none}
+body #eh-assistent .eha-blase.user,body #eh-assistent .eha-kopf{background:var(--gruen)}
+
+
+/* Dunkel: Logo weiß, Zeichnungen mit feiner heller Kontur, damit dunkle Hosen und Haare sich abheben */
+:root[data-theme=dark] .brand img{filter:brightness(0) invert(1)}:root[data-theme=dark] :is(.ankunft,.film img,.film video,.team-raster>img,.region-text img){filter:drop-shadow(0 0 .7px #d9e5dd) drop-shadow(0 0 .7px #d9e5dd)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .brand img{filter:brightness(0) invert(1)}:root:not([data-theme=light]) :is(.ankunft,.film img,.film video,.team-raster>img,.region-text img){filter:drop-shadow(0 0 .7px #d9e5dd) drop-shadow(0 0 .7px #d9e5dd)}}
+@media(max-width:1199px){
+.nav-links{display:none;position:absolute;left:0;right:0;top:100%;flex-direction:column;padding:8px 48px 20px;background:var(--bg);border-bottom:1px solid var(--linie);box-shadow:0 12px 32px rgb(20 36 60/16%)}
+.menu-open .nav-links{display:flex}.nav-links a{min-height:50px;padding:0;font-size:19px;border-top:1px solid var(--linie)}.nav-links a:first-child{border:0}
+.kopf-tel{order:1;margin-left:auto}.menu-toggle{display:block;order:2;margin-left:16px}
+.hero-raster{grid-template-columns:minmax(0,1fr) min(590px,48vw)}.ankunft{width:min(590px,48vw)}
+.region-raster{grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);column-gap:56px}}
+@media(max-width:899px){
+.wrap,.nav,.termin-row{padding-inline:20px}.nav{height:64px}.nav-links{padding:4px 20px 16px}
+.brand img{width:42px}.brand b{font-size:17px}.brand small{font-size:13px}
+.vorspann{font-size:17px}h3{font-size:19px}
+section+section{margin-top:72px}
+.hero-raster,.tag-raster,.preistafel,.tafel-fuss,.team-raster,.region-raster,.ruben-raster,.fragen-raster,.stimmen-reihe,.lage-fuss{grid-template-columns:minmax(0,1fr)}
+.hero-raster{grid-template-rows:none}
+.hero-text{padding-top:10px}h1{font-size:clamp(33px,10.4vw,42px)}
+.hero .vorspann{margin:12px 0 16px}
+.termine-titel{grid-row:2;padding:26px 0 0}
+.ankunft{grid-column:1;grid-row:3;width:min(100%,480px);justify-self:end;margin-top:8px;margin-bottom:-4px}
+.lage{min-height:368px}
+.termin-row,.termin-row:nth-child(2){grid-template-columns:minmax(0,1fr) auto auto;grid-template-rows:68px auto;column-gap:10px;row-gap:12px;min-height:184px;padding-block:0;color:var(--ink);align-items:center;align-content:start}
+.termin-row:before,.termin-row:nth-child(2):before{inset:0 5px auto 0;height:68px}
+.termin-row:nth-child(2):before{inset:0 0 auto}
+.termin-date{display:contents}.termin-date b{grid-area:1/1;color:#fff;font-size:20px;letter-spacing:-.02em}.termin-date small{grid-area:2/1/3/4;font-weight:700;color:var(--ink)}
+.termin-row:nth-child(2) :is(.termin-date b,.termin-meta b){color:#0d3025}
+.termin-meta{grid-area:1/2;text-align:left}.termin-meta b{color:#fff;font-size:20px;letter-spacing:-.02em}.termin-meta small{display:none}
+.termin-cta{grid-area:1/3;padding:0 11px;font-size:16px}
+.termin-info{grid-area:3/1/4/4;margin-top:-10px;padding-bottom:22px}
+.termin-info b{font-size:19px}.termin-info small{display:inline;color:var(--leise)}
+.termine-empty{padding-inline:20px}
+.lage-fuss{gap:4px;padding-top:0}.lage-fuss .zahl{margin-left:14px}
+.tag-raster{row-gap:28px;margin-top:20px}.film{margin-inline:-20px}
+.film-pause{left:20px}
+.ortstext{columns:1;margin-top:72px}
+dt{font-size:24px}
+.preistafel{row-gap:48px;margin-top:28px}.preis{font-size:104px}
+.preisgruppe:nth-child(2) li{display:block}.preisgruppe:nth-child(2) .ue{text-align:left}
+.team-raster,.ruben-raster,.region-raster{gap:32px}.ruben-raster>div{order:0}
+.ruben blockquote{font-size:24px}
+.stimmen-reihe{gap:24px}
+.fragen-raster{gap:28px}.fragen h3{margin-top:24px}
+.foot-grid{grid-template-columns:1fr 1fr;gap:28px 20px}.foot-grid>div:first-child,.foot-grid>div:last-child{grid-column:1/-1}
+.site-footer{margin-top:72px;padding:36px 0 84px}
+body #eh-assistent{bottom:16px}
+/* Chatknopf wartet, solange die Buchungsknöpfe der Termine im Bild sind */
+.lage-da #eh-assistent .eha-knopf[aria-expanded=false]{visibility:hidden}}
+@media(max-width:560px){.hero .kn,.team .kn{width:100%}.hero .knoepfe{gap:10px}.kopf-tel{display:none}.nav-links .nur-klein{display:flex;color:var(--link);font-weight:700}.menu-toggle{margin-left:auto}
+.wege a{font-size:19px}.wege li{gap:10px}.wege span{font-size:15px}.preis{font-size:92px}}
+@media(max-width:350px){.termin-date b,.termin-meta b{font-size:16px!important}.termin-cta{padding:0 8px;font-size:15px}.termin-row{column-gap:8px!important}.brand b{font-size:15px}.brand small{display:none}.kn{padding-inline:12px}}
+@media(min-width:640px) and (max-width:899px){.hero-raster{grid-template-columns:minmax(0,1fr) 47vw;grid-template-rows:1fr auto}h1{font-size:33px}.hero .kn{width:100%}.termine-titel{grid-row:2;padding:18px 0 12px}.ankunft{grid-column:2;grid-row:1/3;width:100%;margin-top:0}}
+@media print{.lage{animation:none}.site-header,#eh-assistent,.film-pause{display:none}}
