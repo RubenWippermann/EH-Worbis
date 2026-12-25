@@ -175,6 +175,7 @@ body #eh-assistent .eha-blase.user,body #eh-assistent .eha-kopf{background:var(-
 /* Dunkel: Logo weiß, Zeichnungen mit feiner heller Kontur, damit dunkle Hosen und Haare sich abheben */
 :root[data-theme=dark] .brand img{filter:brightness(0) invert(1)}:root[data-theme=dark] :is(.ankunft,.film img,.film video,.team-raster>img,.region-text img){filter:drop-shadow(0 0 .7px #d9e5dd) drop-shadow(0 0 .7px #d9e5dd)}
 @media(prefers-color-scheme:dark){:root:not([data-theme=light]) .brand img{filter:brightness(0) invert(1)}:root:not([data-theme=light]) :is(.ankunft,.film img,.film video,.team-raster>img,.region-text img){filter:drop-shadow(0 0 .7px #d9e5dd) drop-shadow(0 0 .7px #d9e5dd)}}
+.lage.lage:has(.termine-empty){min-height:0}
 @media(max-width:1199px){
 .nav-links{display:none;position:absolute;left:0;right:0;top:100%;flex-direction:column;padding:8px 48px 20px;background:var(--bg);border-bottom:1px solid var(--linie);box-shadow:0 12px 32px rgb(20 36 60/16%)}
 .menu-open .nav-links{display:flex}.nav-links a{min-height:50px;padding:0;font-size:19px;border-top:1px solid var(--linie)}.nav-links a:first-child{border:0}
@@ -190,8 +191,8 @@ section+section{margin-top:72px}
 .hero-raster{grid-template-rows:none}
 .hero-text{padding-top:10px}h1{font-size:clamp(33px,10.4vw,42px)}
 .hero .vorspann{margin:12px 0 16px}
-.termine-titel{grid-row:2;padding:26px 0 0}
-.ankunft{grid-column:1;grid-row:3;width:min(100%,480px);justify-self:end;margin-top:8px;margin-bottom:-4px}
+.termine-titel{grid-row:3;padding:18px 0 10px}
+.ankunft{grid-column:1;grid-row:2;width:min(100%,480px);justify-self:end;margin:18px 0 0;border-bottom:2px solid var(--rand)}
 .lage{min-height:368px}
 .termin-row,.termin-row:nth-child(2){grid-template-columns:minmax(0,1fr) auto auto;grid-template-rows:68px auto;column-gap:10px;row-gap:12px;min-height:184px;padding-block:0;color:var(--ink);align-items:center;align-content:start}
 .termin-row:before,.termin-row:nth-child(2):before{inset:0 5px auto 0;height:68px}
@@ -203,7 +204,7 @@ section+section{margin-top:72px}
 .termin-info{grid-area:3/1/4/4;margin-top:-10px;padding-bottom:22px}
 .termin-info b{font-size:19px}.termin-info small{display:inline;color:var(--leise)}
 .termine-empty{padding-inline:20px}
-.lage-fuss{gap:4px;padding-top:0}.lage-fuss .zahl{margin-left:14px}
+.lage-fuss{gap:4px;padding-top:0}.lage-fuss .zahl{display:block;margin-left:0}.lage-fuss .zahl b{min-width:0}html:not(.js) .lage-fuss .zahl{display:none}
 .tag-raster{row-gap:28px;margin-top:20px}.film{margin-inline:-20px}
 .film-pause{left:20px}
 .ortstext{columns:1;margin-top:72px}
@@ -222,5 +223,5 @@ body #eh-assistent{bottom:16px}
 @media(max-width:560px){.hero .kn,.team .kn{width:100%}.hero .knoepfe{gap:10px}.kopf-tel{display:none}.nav-links .nur-klein{display:flex;color:var(--link);font-weight:700}.menu-toggle{margin-left:auto}
 .wege a{font-size:19px}.wege li{gap:10px}.wege span{font-size:15px}.preis{font-size:92px}}
 @media(max-width:350px){.termin-date b,.termin-meta b{font-size:16px!important}.termin-cta{padding:0 8px;font-size:15px}.termin-row{column-gap:8px!important}.brand b{font-size:15px}.brand small{display:none}.kn{padding-inline:12px}}
-@media(min-width:640px) and (max-width:899px){.hero-raster{grid-template-columns:minmax(0,1fr) 47vw;grid-template-rows:1fr auto}h1{font-size:33px}.hero .kn{width:100%}.termine-titel{grid-row:2;padding:18px 0 12px}.ankunft{grid-column:2;grid-row:1/3;width:100%;margin-top:0}}
+@media(min-width:640px) and (max-width:899px){.hero-raster{grid-template-columns:minmax(0,1fr) 47vw;grid-template-rows:1fr auto}h1{font-size:33px}.hero .kn{width:100%}.termine-titel{grid-row:2;padding:18px 0 12px}.ankunft{grid-column:2;grid-row:1/3;width:100%;margin:0 0 -4px;border:0}}
 @media print{.lage{animation:none}.site-header,#eh-assistent,.film-pause{display:none}}

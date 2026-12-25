@@ -13,7 +13,10 @@ test('Markenfarbe ist BWW-Gruen #25704e, kein Tuerkis mehr', () => {
 });
 test('Gruen nie flaechig: Band und CTA-Band neutral', () => {
   assert.equal(tok('band'), '#0d3025');
-  assert.match(css, /:root \.cta-band\{background:var\(--band\)\}/);
+  // Seit 25.12.2026 ist der Abschluss eine Zeile mit Linie, ohne eigene Fläche.
+  const cta = css.match(/:root \.cta-band\{([^}]*)\}/)[1];
+  assert.doesNotMatch(cta, /background/);
+  assert.match(cta, /border-top:3px solid var\(--rand\)/);
 });
 test('Zweier-Knopfgruppe stapelt mobil statt dreizeilig umzubrechen', () => {
   assert.match(css, /@media\(max-width:560px\)\{\.cta-actions:not\(:has\(>:nth-child\(3\)\)\)\{grid-auto-flow:row;width:100%\}/);

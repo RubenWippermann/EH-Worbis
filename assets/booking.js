@@ -160,11 +160,11 @@
     if (abgesagt) return '<div class="termin-row is-cancelled">' + inner + '<span class="termin-cta">Fällt aus</span></div>';
     if (voll) {
       return '<div class="termin-row is-full">' + inner + '<button type="button" class="termin-cta wl-open" data-termin="' + esc(k.id) +
-        '" data-titel="' + esc(titelAnzeige(k.titel)) + '" data-datum="' + esc(fmtRange(k)) + (k.stadt ? ' · ' + esc(k.stadt) : '') + '">Warteliste →</button></div>';
+        '" data-titel="' + esc(titelAnzeige(k.titel)) + '" data-datum="' + esc(fmtRange(k)) + (k.stadt ? ' · ' + esc(k.stadt) : '') + '">Warteliste</button></div>';
     }
     var url = mitQuelle(sichereUrl(k.buchungs_url, null) || API + '/buchen?termin=' + encodeURIComponent(k.id || ''));
     return '<a class="termin-row" href="' + esc(url) + '" target="_blank" rel="noopener" data-termin-id="' + esc(k.id || '') +
-      '" data-titel="' + esc(label(titelAnzeige(k.titel))) + '">' + inner + '<span class="termin-cta">Platz buchen →</span></a>';
+      '" data-titel="' + esc(label(titelAnzeige(k.titel))) + '">' + inner + '<span class="termin-cta">Platz buchen</span></a>';
   }
 
   var EMPTY = '<p class="termine-empty">Für diesen Zeitraum sind gerade keine offenen Termine freigeschaltet. Neue Termine kommen laufend dazu — oder fragt direkt einen <a href="/inhouse-kurse/">Kurs bei euch vor Ort</a> an.</p>';
@@ -279,7 +279,7 @@
     function apply() {
       var a = artSel ? artSel.value : '', s = stadtSel ? stadtSel.value : '';
       var f = all.filter(function (k) { return (!a || k.kursart === a) && (!s || k.stadt === s); }).sort(sortiere);
-      rows.innerHTML = f.length ? f.map(rowHTML).join('') : '<p class="termine-empty">Für diese Auswahl ist gerade nichts frei. <a href="/inhouse-kurse/">Wunschtermin anfragen →</a></p>';
+      rows.innerHTML = f.length ? f.map(rowHTML).join('') : '<p class="termine-empty">Für diese Auswahl ist gerade nichts frei. <a href="/inhouse-kurse/">Wunschtermin anfragen</a></p>';
       if (count) count.textContent = f.length + (f.length === 1 ? ' Termin' : ' Termine');
       legendeBauen(el.querySelector('.tk-legende'), f);
       kalFilter = f; if (ansicht === 'kalender') kalBauen(el.querySelector('.tk'), f);
@@ -317,7 +317,7 @@
         if (arten.length) list = list.filter(function (k) { return arten.indexOf(String(k.kursart || '')) !== -1; });
         if (!list.length) {
           el.innerHTML = arten.length
-            ? '<p class="termine-empty">Für dieses Format ist gerade kein offener Termin ausgeschrieben. Als Kurs bei euch vor Ort jederzeit möglich — <a href="/inhouse-kurse/">Wunschtermin anfragen →</a></p>'
+            ? '<p class="termine-empty">Für dieses Format ist gerade kein offener Termin ausgeschrieben. Als Kurs bei euch vor Ort jederzeit möglich — <a href="/inhouse-kurse/">Wunschtermin anfragen</a></p>'
             : EMPTY;
           return;
         }
@@ -325,7 +325,7 @@
           var auswahl = list;
           if (limit > 0) {
             var frei = list.filter(function (k) { return !zu(k); });
-            if (!frei.length) { el.innerHTML = '<p class="termine-empty">Diese Termine sind belegt — schreib uns, wir finden einen Platz: <a href="/inhouse-kurse/#anfrage">Anfragen →</a></p>'; return; }
+            if (!frei.length) { el.innerHTML = '<p class="termine-empty">Diese Termine sind belegt — schreib uns, wir finden einen Platz: <a href="/inhouse-kurse/#anfrage">Anfragen</a></p>'; return; }
             auswahl = frei;
           }
           var zeigen = limit > 0 ? auswahl.slice(0, limit) : auswahl;

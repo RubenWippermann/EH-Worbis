@@ -12,6 +12,7 @@ test('Baby-/Kind-Kurs und alle Ratgeber tragen genau einen Medizin-Hinweis', () 
   assert.ok(s.length > 10);
   for (const p of s) assert.equal(lies(p).split('class="med-hinweis"').length - 1, 1, p);
 });
-test('Kopf-Knopf „Kurs anfragen“: weiße Schrift auf dem Grün', () => {
-  assert.ok(lies('assets/styles.css').includes(':root .nav-cta,:root .nav-cta:hover{color:#fff!important}'));
+// Seit 25.12.2026 haben alle Seiten den Kopf der Startseite ohne eigenen Anfrage-Knopf; geprüft wird der volle Knopf.
+test('Voller Knopf: weiße Schrift auf dem Grün, auch beim Überfahren', () => {
+  assert.ok(lies('assets/styles.css').includes('.btn.primary,.btn.light{background:var(--gruen);border-color:var(--gruen);color:#fff}.btn.primary:hover,.btn.light:hover{background:var(--dunkel)'));
 });
