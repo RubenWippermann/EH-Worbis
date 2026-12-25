@@ -1,8 +1,7 @@
-/* Startseite Worbis: Film ab Sichtbarkeit, zurückgezogene Stimmen entfernen. Termine füllt booking.js, Menü und Farbschema site.js.
-   Muss vor site.js laufen: main.__mehr schaltet dort das Einklappen langer Absatzfolgen für diese Seite ab. */
+/* Startseite Worbis: Film ab Sichtbarkeit, zurückgezogene Stimmen entfernen. Termine füllt booking.js, Menü und Farbschema site.js. */
 (function () {
   'use strict';
-  var d = document; d.querySelector('main').__mehr = 1;
+  var d = document;
 
   /* Film mit durchsichtigem Grund: WebM/VP9 für Chrome, Edge und Firefox, HEVC mit Alpha für Safari.
      Reduzierte Bewegung, Datensparmodus, 2G: Es bleibt das Standbild. */

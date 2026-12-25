@@ -1,9 +1,10 @@
 /* Unterseiten erstehilfe-worbis.de (25.12.2026). Maßstab ist start.css (Startseite): gleiche Werte, gleiche Bauteile.
    Je Vorlage eine Klasse am body (auftritt.py): v-kurs, v-ort, v-artikel, v-liste, v-anfrage, v-ueber, v-recht.
-   Farben nur aus marken.ts. */
-@font-face{font-family:"Work Sans";src:url(/assets/fonts/work-sans-700.woff2) format("woff2");font-weight:700;font-display:swap}
+   Farben nur aus marken.ts.
+   Schriften werden vorgeladen; kommen sie zu spät, bleibt für diesen Aufruf die Ersatzschrift (optional statt swap: kein Sprung). */
+@font-face{font-family:"Work Sans";src:url(/assets/fonts/work-sans-700.woff2) format("woff2");font-weight:700;font-display:optional}
 @font-face{font-family:"Work Sans Ersatz";src:local("Arial Bold"),local("Arial-BoldMT");font-weight:700;size-adjust:103.82%;ascent-override:89.58%;descent-override:23.41%;line-gap-override:0%}
-@font-face{font-family:InterVar;src:url(/assets/fonts/inter-var.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:InterVar;src:url(/assets/fonts/inter-var.woff2) format("woff2");font-weight:100 900;font-display:optional}
 @font-face{font-family:"InterVar Fallback";src:local("Arial"),local("Helvetica Neue"),local("Helvetica");size-adjust:107.4%;ascent-override:90.2%;descent-override:22.5%;line-gap-override:0%}
 :root{--bg:#ffffff;--ink:#0d3025;--leise:#5b6e64;--linie:#d9e5dd;--link:#25704e;--gruen:#25704e;--dunkel:#1a5439;--hell:#8bbf73;--rand:#25704e;--titel:"Work Sans","Work Sans Ersatz",Arial,sans-serif;
 --faden:repeating-linear-gradient(90deg,#ffffff14 0 1.2px,transparent 1.2px 4.4px);--faden-hell:repeating-linear-gradient(90deg,#ffffff2b 0 1.2px,transparent 1.2px 4.4px);
@@ -62,6 +63,8 @@ small{font-size:15px}
 .page-hero h1{margin-bottom:18px;max-width:21em}
 .page-hero h1~p{margin-bottom:14px}.page-hero .hero-actions{margin:10px 0 22px}
 .page-hero .muted{font-size:15px}
+/* Link im Satz: Tippfläche über 44 px, ohne die Zeile zu verändern */
+.v-recht a[href$="shop-wippermann.de/impressum"]{padding-block:14px}
 .crumbs{display:flex;flex-wrap:wrap;align-items:center;gap:0 8px;margin-bottom:14px;font-size:15px;color:var(--leise)}
 .crumbs a,.crumbs span[aria-current]{display:inline-flex;align-items:center;min-height:44px}.crumbs a{min-width:44px;color:var(--leise)}
 .koop,.kursort{font-size:15px;line-height:1.5;color:var(--leise)}
@@ -99,6 +102,8 @@ small{font-size:15px}
 .v-liste .page-hero>.wrap:after{grid-row:20;height:100px;margin:0 calc(50% - 50vw) 0 0;justify-self:end;width:calc(min(100%,560px) + 50vw - 50%);z-index:0;
 background:linear-gradient(transparent 4px,#ffffff99 4px 5.5px,transparent 5.5px 34px,transparent 34px) 0 0/100% 100%,var(--faden),linear-gradient(var(--hell) 0 32px,var(--gruen) 32px 66px,var(--dunkel) 66px);
 clip-path:polygon(calc(100% - var(--auf,100%)) 0,100% 0,100% 100%,calc(40% + 6px) 100%,40% 66px,calc(20% + 6px) 66px,20% 32px,calc(100% - var(--auf,100%) + 6px) 32px)}
+/* Druckverband (Nordhausen): Beine enden offen, das Bild steht deshalb hinter der Bahn */
+.kopf-bild:has(img[src*="21-druckverband"]){z-index:-1}.v-ort .page-hero:has(img[src*="21-druckverband"])>.wrap:before{margin-right:0}.kopf-bild img[src*="21-druckverband"]{transform:translateY(7.5%)}
 .v-ueber .kopf-bild{z-index:0}.v-ueber .page-hero>.wrap:after{z-index:1}
 /* Artikel und Rechtstexte: ein kurzes Stück Binde von rechts, neben der Überschrift */
 .v-artikel .page-hero>.wrap:before,.v-recht .page-hero>.wrap:before{display:none}
@@ -182,7 +187,8 @@ summary::-webkit-details-marker{display:none}
 summary:after{content:"";flex:none;width:10px;height:10px;margin-right:4px;border:solid var(--rand);border-width:0 2px 2px 0;transform:translateY(-3px) rotate(45deg)}
 details[open]>summary:after{transform:translateY(3px) rotate(225deg)}
 .faq details:first-child summary{border-top:1px solid var(--linie)}.faq-body{max-width:66ch;padding:14px 0 18px}
-details.mehr>summary.summary,main details.mehr>summary{text-decoration:none;justify-content:flex-start;border:0;color:var(--link);text-decoration:underline;text-underline-offset:.18em;text-decoration-thickness:1px}
+details.mehr{margin:.25em 0 1em}
+details.mehr>summary.summary,main details.mehr>summary{min-height:44px;gap:.4em;font-weight:600;justify-content:flex-start;border:0;color:var(--link);text-decoration:underline;text-underline-offset:.18em;text-decoration-thickness:1px}
 
 /* Termine: Zeilen ohne Kasten, Überschrift direkt darüber */
 .section-head:has(+.termine),.section-head:has(+[data-termine]){margin-bottom:18px}
@@ -304,4 +310,5 @@ table:has(td a[href^="tel:"]){min-width:0}table:has(td a[href^="tel:"]) :is(tbod
 @media(max-width:350px){.brand b{font-size:15px}.brand small{display:none}.btn{padding-inline:12px}.sticky-cta{padding-inline:12px}.sticky-cta a{font-size:15px}}
 @media print{.site-header,#eh-assistent,.sticky-cta,.kurs-film-pause{display:none}.page-hero>.wrap{animation:none}}
 @media(max-width:560px){table:has([data-spalte]){min-width:0}table:has([data-spalte]) :is(tbody,tr,td,th){display:block}table:has([data-spalte]) thead{display:block;position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}table:has([data-spalte]) tr{padding:14px 0;border-bottom:1px solid var(--linie)}table:has([data-spalte]) :is(td,th){padding:0;border:0;text-align:left}table:has([data-spalte]) tr>:first-child{font-weight:700}.table-wrap td a{white-space:normal;overflow-wrap:anywhere}td[data-spalte]{margin-top:4px}td[data-spalte]:before{content:attr(data-spalte)": ";color:var(--leise)}}
+@media(max-width:374px){.v-ort .page-hero>.wrap:before{margin-right:4px}.v-ort .page-hero .eyebrow{font-size:16px}}
 @media(max-width:359px){.kopf-bild .ki-hinweis{white-space:normal}.page-hero h1{font-size:30px}.table-wrap table:not(:has(thead)) :is(tbody,tr,th,td){display:block}.table-wrap table:not(:has(thead)) tr{padding:10px 0;border-bottom:1px solid var(--linie)}.table-wrap table:not(:has(thead)) :is(th,td){width:auto;padding:0;border:0}}

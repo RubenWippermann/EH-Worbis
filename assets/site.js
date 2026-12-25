@@ -20,22 +20,9 @@
   }
 })();
 
-;(function(){/* Keine Textwände (Ruben 11.12.): lange Absatzfolgen klappen unter „Mehr Infos“ ein; Text bleibt im HTML. */
-function los(){var m=document.querySelector("main")||document.body;
-if(/(agb|datenschutz|impressum|widerruf|barriere)/i.test(location.pathname)||m.__mehr)return;m.__mehr=1;
-var st=document.createElement("style");st.textContent="details.mehr{margin:.25em 0 1em;text-align:inherit}details.mehr>summary{cursor:pointer;font-weight:600;min-height:44px;display:flex;align-items:center;gap:.4em;text-decoration:underline;text-underline-offset:3px}";document.head.appendChild(st);
-function passt(e){return e&&/^(P|UL|OL|H3|H4|TABLE|BLOCKQUOTE)$/.test(e.tagName)&&!e.querySelector("input,button,select,textarea,img,[data-termine]")&&!/(^| )(btn|knopf|stand|status|btn-row)/.test(e.className)}
-function w(e){return e.textContent.trim().split(/\s+/).length}
-m.querySelectorAll("h2").forEach(function(h){if(h.closest("details,form,nav,footer,aside,[role=dialog]"))return;
-var r=[],e=h.nextElementSibling;while(passt(e)){r.push(e);e=e.nextElementSibling}
-/* T-1934: unter der Überschrift bleibt immer der erste Inhalt sichtbar (Zwischenüberschriften und kurze Einleitungen zählen nicht allein); nur Listen über 120 Wörter klappen ganz ein und sagen, was dahinter steckt. */
-var start=0,sicht=0;while(start<r.length&&(sicht<15||/^H/.test(r[start-1].tagName))){if(!/^H/.test(r[start].tagName))sicht+=w(r[start]);start++}
-var lang=r.length&&/^(UL|OL)$/.test(r[0].tagName)&&w(r[0])>120;if(lang)start=0;
-var rest=r.slice(start),n=rest.reduce(function(s,x){return s+w(x)},0);if(n<60)return;
-var d=document.createElement("details"),s=document.createElement("summary");d.className="mehr";s.textContent=lang?"Alle "+r[0].children.length+" Punkte anzeigen":"Mehr Infos";d.appendChild(s);h.parentNode.insertBefore(d,rest[0]);rest.forEach(function(x){d.appendChild(x)})});
+;(function(){/* Lange Absatzfolgen stehen fertig eingeklappt im HTML (details.mehr, Generator auftritt.py). Hier nur: Sprungziel in einer Klappe öffnen, zum Drucken alle öffnen. */
 function auf(){var t=location.hash&&document.getElementById(location.hash.slice(1));var d=t&&t.closest("details.mehr");if(d){d.open=true;t.scrollIntoView()}}
-auf();addEventListener("hashchange",auf);addEventListener("beforeprint",function(){document.querySelectorAll("details.mehr").forEach(function(d){d.open=true})})}
-document.readyState==="loading"?document.addEventListener("DOMContentLoaded",los):los()})();
+auf();addEventListener("hashchange",auf);addEventListener("beforeprint",function(){document.querySelectorAll("details.mehr").forEach(function(d){d.open=true})})})();
 
 /* T-1545: vorgerenderte Terminzeilen mit Beginn vor heute ausblenden (nur Anzeige, keine Daten) */
 (function(){var M={Jan:0,Feb:1,"Mär":2,Apr:3,Mai:4,Jun:5,Jul:6,Aug:7,Sep:8,Okt:9,Nov:10,Dez:11},h=new Date();h.setHours(0,0,0,0);
