@@ -273,7 +273,7 @@
       '<span class="tf-ansicht" role="group" aria-label="Ansicht wählen"><button type="button" data-ansicht="liste" aria-pressed="true">Liste</button><button type="button" data-ansicht="kalender" aria-pressed="false">Kalender</button></span>' +
       '<span class="tf-count" aria-live="polite"></span></div>';
     stilEinfuegen();
-    el.innerHTML = bar + '<details class="tk-leg"><summary>Farben erklären</summary><ul class="tk-legende" aria-label="Farben der Kursarten"></ul></details><div class="termine-rows"></div><div class="tk" hidden></div>';
+    el.innerHTML = bar + '<details class="tk-leg" hidden><summary>Farben erklären</summary><ul class="tk-legende" aria-label="Farben der Kursarten"></ul></details><div class="termine-rows"></div><div class="tk" hidden></div>';
     var artSel = el.querySelector('.tf-art'), stadtSel = el.querySelector('.tf-stadt'), rows = el.querySelector('.termine-rows'), count = el.querySelector('.tf-count');
     var ansicht = 'liste', kalFilter = [];
     function apply() {
@@ -290,7 +290,7 @@
       b.addEventListener('click', function () {
         ansicht = b.getAttribute('data-ansicht');
         Array.prototype.forEach.call(el.querySelectorAll('.tf-ansicht button'), function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
-        var kal = el.querySelector('.tk'); rows.hidden = ansicht === 'kalender'; kal.hidden = ansicht !== 'kalender';
+        var kal = el.querySelector('.tk'); rows.hidden = ansicht === 'kalender'; kal.hidden = ansicht !== 'kalender'; legDet.hidden = kal.hidden;   // Farben gibt es nur im Kalender
         if (ansicht === 'kalender') kalBauen(kal, kalFilter); else legendeBauen(el.querySelector('.tk-legende'), kalFilter);
       });
     });
