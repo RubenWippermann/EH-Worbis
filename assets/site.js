@@ -28,8 +28,11 @@ function passt(e){return e&&/^(P|UL|OL|H3|H4|TABLE|BLOCKQUOTE)$/.test(e.tagName)
 function w(e){return e.textContent.trim().split(/\s+/).length}
 m.querySelectorAll("h2").forEach(function(h){if(h.closest("details,form,nav,footer,aside,[role=dialog]"))return;
 var r=[],e=h.nextElementSibling;while(passt(e)){r.push(e);e=e.nextElementSibling}
-var start=r.length&&r[0].tagName==="P"&&w(r[0])<=70?1:0,rest=r.slice(start),n=rest.reduce(function(s,x){return s+w(x)},0);if(n<60)return;
-var d=document.createElement("details"),s=document.createElement("summary");d.className="mehr";s.textContent="Mehr Infos";d.appendChild(s);h.parentNode.insertBefore(d,rest[0]);rest.forEach(function(x){d.appendChild(x)})});
+/* T-1934: unter der Überschrift bleibt immer der erste Inhalt sichtbar (Zwischenüberschriften und kurze Einleitungen zählen nicht allein); nur Listen über 120 Wörter klappen ganz ein und sagen, was dahinter steckt. */
+var start=0,sicht=0;while(start<r.length&&(sicht<15||/^H/.test(r[start-1].tagName))){if(!/^H/.test(r[start].tagName))sicht+=w(r[start]);start++}
+var lang=r.length&&/^(UL|OL)$/.test(r[0].tagName)&&w(r[0])>120;if(lang)start=0;
+var rest=r.slice(start),n=rest.reduce(function(s,x){return s+w(x)},0);if(n<60)return;
+var d=document.createElement("details"),s=document.createElement("summary");d.className="mehr";s.textContent=lang?"Alle "+r[0].children.length+" Punkte anzeigen":"Mehr Infos";d.appendChild(s);h.parentNode.insertBefore(d,rest[0]);rest.forEach(function(x){d.appendChild(x)})});
 function auf(){var t=location.hash&&document.getElementById(location.hash.slice(1));var d=t&&t.closest("details.mehr");if(d){d.open=true;t.scrollIntoView()}}
 auf();addEventListener("hashchange",auf);addEventListener("beforeprint",function(){document.querySelectorAll("details.mehr").forEach(function(d){d.open=true})})}
 document.readyState==="loading"?document.addEventListener("DOMContentLoaded",los):los()})();
