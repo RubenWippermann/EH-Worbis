@@ -276,7 +276,7 @@ body #eh-assistent .eha-knopf,body #eh-assistent .eha-senden{background:var(--gr
 @media(max-width:899px){
 .wrap,.nav{padding-inline:20px}.nav{height:64px}.nav-links{padding:4px 20px 16px}
 .brand img{width:42px}.brand b{font-size:17px}.brand small{font-size:13px}
-h1{font-size:clamp(31px,9.2vw,40px)}h3{font-size:19px}.lead{font-size:17px}
+h1{font-size:clamp(31px,9.2vw,40px)}.v-kurs .page-hero h1{font-size:clamp(28px,8vw,38px)}h3{font-size:19px}.lead{font-size:17px}
 .page-hero>.wrap,.page-hero>.wrap:has(>:is(.kopf-bild,.kurs-film)){grid-template-columns:minmax(0,1fr);padding-top:0}
 .crumbs{margin-bottom:4px}.crumbs span[aria-current]{display:none}.crumbs a+span:nth-last-child(2){display:none}
 .kopf-bild,.kurs-film{grid-row:19;width:min(100%,400px);margin:6px 0 -5px}

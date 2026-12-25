@@ -8,7 +8,7 @@ const ent = (s) => s.replace(/&amp;/g, '&').replace(/&quot;/g, '"');
 const meta = (h, a, n) => { const m = h.match(new RegExp(`<meta ${a}="${n}" content="([^"]*)"`)); return m ? ent(m[1]) : null; };
 const SEITEN = {
   'standorte/index.html': ['Erste-Hilfe-Kurs Eichsfeld: Orte und offene Termine', 'Erste-Hilfe-Kurse im Eichsfeld und in Nordthüringen: Kursraum in Leinefelde-Worbis, nah an Heiligenstadt, Dingelstädt und Nordhausen. Termin online buchen.'],
-  'standorte/heilbad-heiligenstadt/index.html': [null, 'Erste-Hilfe-Kurs für Heilbad Heiligenstadt (37308): 20 km über die B247 bis zum Kursraum in Worbis. Termin online buchen, Bescheinigung nach dem Kurs.'],
+  'standorte/heilbad-heiligenstadt/index.html': [null, 'Erste-Hilfe-Kurs für Heilbad Heiligenstadt (37308): 23 km über die B247 bis zum Kursraum in Worbis. Termin online buchen, Bescheinigung nach dem Kurs.'],
   'inhouse-kurse/index.html': [null, 'Erste-Hilfe-Kurse direkt in deinem Betrieb, in Kita, Hort oder Verein: im Eichsfeld, in Nordthüringen und bundesweit als Inhouse-Schulung der BWW.'],
 };
 for (const [f, [titel, desc]] of Object.entries(SEITEN)) {

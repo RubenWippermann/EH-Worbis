@@ -347,10 +347,12 @@
   function initCounters() {
     var els = document.querySelectorAll('[data-termine-count]');
     if (!els.length) return;
+    /* Ohne Zahl die ganze Zeile „offene Termine buchbar“ ausblenden; der Platz bleibt, damit nichts springt. */
+    function zeile(el, da) { var z = el.closest && el.closest('.zahl'); if (z) z.style.visibility = da ? '' : 'hidden'; }
     loadFeed().then(function (all) {
       var n = all.filter(function (k) { return !k.ausgebucht && k.eventStatus !== 'cancelled'; }).length;
-      Array.prototype.forEach.call(els, function (el) { el.textContent = n > 0 ? String(n) : '—'; });
-    }).catch(function () {});
+      Array.prototype.forEach.call(els, function (el) { el.textContent = n > 0 ? String(n) : '—'; zeile(el, n > 0); });
+    }).catch(function () { Array.prototype.forEach.call(els, function (el) { zeile(el, el.textContent !== '—'); }); });
   }
 
   /* ---------- Formulare (data-api="…") ---------- */
