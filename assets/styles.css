@@ -64,7 +64,7 @@ small{font-size:15px}
 .page-hero h1~p{margin-bottom:14px}.page-hero .hero-actions{margin:10px 0 22px}
 .page-hero .muted{font-size:15px}
 /* Link im Satz: Tippfläche über 44 px, ohne die Zeile zu verändern */
-.v-recht a[href$="shop-wippermann.de/impressum"]{padding-block:14px}
+main a[href$="shop-wippermann.de/impressum"]{padding-block:14px}
 .crumbs{display:flex;flex-wrap:wrap;align-items:center;gap:0 8px;margin-bottom:14px;font-size:15px;color:var(--leise)}
 .crumbs a,.crumbs span[aria-current]{display:inline-flex;align-items:center;min-height:44px}.crumbs a{min-width:44px;color:var(--leise)}
 .koop,.kursort{font-size:15px;line-height:1.5;color:var(--leise)}
